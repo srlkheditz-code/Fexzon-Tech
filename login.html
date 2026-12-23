@@ -1,37 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fexon - Tech</title>
+    <title>Fexzon - Login</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&display=swap">
     <link rel="icon" type="image/png" href="assets/fexzon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <form class="login-form">
-        <div class="login-box">
-            <button class="login-btn" type="button">
-                <p>Login</p>
-            </button>
-            <button class="register-btn" type="button">
-                <p>Register</p>
-            </button>
-            <!--Login Page First-->
-            <h2>Welcome Back</h2>
-            <p>Use your email and password you've already registered</p>
-            <div class="input">
-                <label for="login-email">Email<span class="req">*</span></label>
-                <input class="email" id="login-email" type="email" autocomplete="email" required>
+<body class="login-page">
 
-                <label for="login-pw">Password<span class="req">*</span></label><a href="reset.html">Forgot password?</a>
-                <input class="pw" id="login-pw" type="password" autocomplete="password" required>
+    <div class="logo-top">
+            <a class="brand" href="index.html" aria-label="Fexzon, back to top">
+                <img src="assets/fexzon.png" alt="" width="40" height="40">
+                <span class="brand-name">Fex<span class="brand-accent">zon</span></span>
+            </a>
+    </div>
 
-                <button class="btn-submit-login" type="submit">Login</button>
+    <div class="login-box">
+
+        <form id="login-form">
+            <h2>Welcome back</h2>
+            <p>Use the email and password you registered with.</p>
+
+            <label for="login-email">Email <span class="req">*</span></label>
+            <input id="login-email" type="email" autocomplete="email" required>
+
+            <div class="label-row">
+                <label for="login-pw">Password <span class="req">*</span></label>
+                <a href="reset.html">Forgot password?</a>
             </div>
-        </div>
-    </form>
+            <input id="login-pw" type="password" autocomplete="current-password" required>
+
+            <button class="btn-submit" type="submit">Login</button>
+
+            <p class="switch-text">Don't have account yet? <a href="#" id="show-register">Register</a></p>
+        </form>
+
+        <form id="register-form" class="hidden">
+            <h2>Create account</h2>
+            <p>It only takes a minute.</p>
+
+            <label for="reg-name">Full name <span class="req">*</span></label>
+            <input id="reg-name" type="text" autocomplete="name" required>
+
+            <label for="reg-email">Email <span class="req">*</span></label>
+            <input id="reg-email" type="email" autocomplete="email" required>
+
+            <label for="reg-pw">Password <span class="req">*</span></label>
+            <input id="reg-pw" type="password" autocomplete="new-password" minlength="8" required>
+
+            <label for="reg-pw2">Confirm password <span class="req">*</span></label>
+            <input id="reg-pw2" type="password" autocomplete="new-password" minlength="8" required>
+
+            <button class="btn-submit" type="submit">Register</button>
+
+            <p class="switch-text">Already have account? <a href="#" id="show-login">Login</a></p>
+        </form>
+
+    </div>
+
+    <script>
+        const loginForm = document.getElementById("login-form");
+        const registerForm = document.getElementById("register-form");
+
+        document.getElementById("show-register").addEventListener("click", function (event) {
+            event.preventDefault();
+            loginForm.classList.add("hidden");
+            registerForm.classList.remove("hidden");
+        });
+
+        document.getElementById("show-login").addEventListener("click", function (event) {
+            event.preventDefault();
+            registerForm.classList.add("hidden");
+            loginForm.classList.remove("hidden");
+        });
+    </script>
 
 </body>
 
