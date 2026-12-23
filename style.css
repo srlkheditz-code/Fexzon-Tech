@@ -87,7 +87,6 @@ header {
 }
 
 .tg-btn {
-  position: absolute;
   display: flex;
   align-items: center;
   height: 46px;
