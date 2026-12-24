@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,20 +15,15 @@
         <div class="logo-top">
             <a class="brand" href="#top" aria-label="Fexzon, back to top">
                 <img src="assets/fexzon.png" alt="" width="40" height="40">
-                <span class="brand-name">Fex<span class="brand-accent">zon</span></span>
+                <span class="brand-name">Fex<span class="brand-accent">zon</span><span
+                        class="brand-under">Tech-Accessories</span></span>
             </a>
         </div>
-        <nav class="menu">
-            <a href="#home">Home</a>
-            <a href="#product">Product</a>
-            <a href="#pc">PC Build</a>
-            <a href="#accessories">Accessories</a>
-        </nav>
         <form class="search-box" action="#" method="get" role="search">
             <input class="search" type="search" name="q" placeholder="Search..."
                 aria-label="Search through site content" required autocomplete="off">
-            <button class="search-btn" type="button">
-                <img src="assets/search-icon.png" width="10">
+            <button class="search-btn" type="submit" aria-label="submit-search">
+                <img class="search-icon" src="assets/search-icon.png" alt="search" width="16px">
             </button>
         </form>
         <div class="actions">
@@ -38,29 +34,126 @@
                 <img src="assets/user.png" width="16px">
             </a>
         </div>
-
-        <!--Keep
-        <div class="member" >
-            <p class="nav-pf">Our Member</p>
-            <a class="pf" href="https://t.me/sarannsadboi">
-                <img src="founder.webp" alt="" width="30" height="30">
-            </a>
-            <a class="pf" href="https://t.me/peongutdom">
-                <img src="oudom.jpg" alt="" width="30" height="30">
-            </a>
-            <a class="pf" href="https://t.me/Phon_Sophea_07">
-                <img src="sophea.jpg" alt="" width="30" height="30">
-            </a>
-            <a class="pf" href="https://t.me/HiekSaran">
-                <img src="saran.jpg" alt="" width="30" height="30">
-            </a>
-            <a class="pf" href="https://t.me/sarannsadboi">
-                <img src="founder.webp" alt="" width="30" height="30">
-            </a>
-        </div>
-        -->
-
     </header>
+
+    <div class="nav-menu">
+        <!--Navigation-->
+        <nav class="menu">
+            <a href="#home">Home</a>
+            <a href="#product">Product</a>
+            <a href="#pc">PC Build</a>
+            <a href="#accessories">Accessories</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+
+    <main class="shop" id="home">
+        <h2 class="shop-title">Home - Popular Products</h2>
+        <p class="no-result hidden" id="no-result">No products found.</p>
+
+        <div class="product-list">
+
+            <div class="product-card">
+                <img class="product-img" src="assets/headphone.jpg" alt="StudioPro Wireless Headphones">
+                <div class="product-info">
+                    <p class="category">Audio</p>
+                    <h3 class="product-name">StudioPro Wireless Headphones</h3>
+                    <p class="price">$89.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img placeholder"></div>
+                <div class="product-info">
+                    <p class="category">Accessories</p>
+                    <h3 class="product-name">RGB Mechanical Keyboard</h3>
+                    <p class="price">$75.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img placeholder"></div>
+                <div class="product-info">
+                    <p class="category">Gaming</p>
+                    <h3 class="product-name">UltraLight Wireless Mouse</h3>
+                    <p class="price">$55.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img placeholder"></div>
+                <div class="product-info">
+                    <p class="category">PC Build</p>
+                    <h3 class="product-name">27" 165Hz Gaming Monitor</h3>
+                    <p class="price">$229.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img placeholder"></div>
+                <div class="product-info">
+                    <p class="category">PC Build</p>
+                    <h3 class="product-name">RTX Graphics Card 8GB</h3>
+                    <p class="price">$399.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img placeholder"></div>
+                <div class="product-info">
+                    <p class="category">Wearables</p>
+                    <h3 class="product-name">FitTrack Smart Watch S2</h3>
+                    <p class="price">$149.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!--Search Funtion
+    <script>
+        const searchForm = document.querySelector(".search-box");
+        const searchInput = document.querySelector(".search");
+        const cards = document.querySelectorAll(".product-card");
+        const noResult = document.getElementById("no-result");
+
+        function searchProducts() {
+            const text = searchInput.value.toLowerCase().trim();
+            let found = 0;
+
+            cards.forEach(function (card) {
+                const cardText = card.textContent.toLowerCase();
+
+                if (cardText.includes(text)) {
+                    card.classList.remove("hidden");
+                    found++;
+                } else {
+                    card.classList.add("hidden");
+                }
+            });
+
+            if (found === 0) {
+                noResult.classList.remove("hidden");
+            } else {
+                noResult.classList.add("hidden");
+            }
+        }
+
+        searchForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            searchProducts();
+            document.getElementById("product").scrollIntoView();
+        });
+
+        searchInput.addEventListener("input", searchProducts);
+    </script>
+    -->
 </body>
 
 </html>
