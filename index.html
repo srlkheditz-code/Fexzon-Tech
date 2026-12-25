@@ -11,50 +11,58 @@
 </head>
 
 <body>
-    <header class="header-logo" data-header>
-        <div class="logo-top">
-            <a class="brand" href="#top" aria-label="Fexzon, back to top">
-                <img src="assets/fexzon.png" alt="" width="40" height="40">
-                <span class="brand-name">Fex<span class="brand-accent">zon</span><span
-                        class="brand-under">Tech-Accessories</span></span>
-            </a>
-        </div>
-        <form class="search-box" action="#" method="get" role="search">
-            <input class="search" type="search" name="q" placeholder="Search..."
-                aria-label="Search through site content" required autocomplete="off">
-            <button class="search-btn" type="submit" aria-label="submit-search">
-                <img class="search-icon" src="assets/search-icon.png" alt="search" width="16px">
-            </button>
-        </form>
-        <div class="actions">
-            <a class="tg-btn" href="https://t.me/fexzon_tech">
-                <img src="assets/Telegram_logo.png" width="46px">
-            </a>
-            <a class="acc-btn" href="login.html" aria-label="My account">
-                <img src="assets/user.png" width="16px">
-            </a>
-        </div>
-    </header>
+    <div class="welcome">
+        <img id="line1" src="assets/line.png">
+        <h2>Welcome to Our Website</h2>
+        <img id="line2" src="assets/line.png">
+    </div>
+    <div class="top-bar">
+        <header class="header-logo" data-header>
+            <div class="logo-top">
+                <a class="brand" href="#top" aria-label="Fexzon, back to top">
+                    <img src="assets/fexzon.png" alt="" width="40" height="40">
+                    <span class="brand-name">Fex<span class="brand-accent">zon</span><span
+                            class="brand-under">Tech-Accessories</span></span>
+                </a>
+            </div>
+            <form class="search-box" action="#" method="get" role="search">
+                <input class="search" type="search" name="q" placeholder="Search..."
+                    aria-label="Search through site content" autocomplete="off">
+                <button class="search-btn" type="submit" aria-label="submit-search">
+                    <img class="search-icon" src="assets/search-icon.png" alt="search" width="16px">
+                </button>
+            </form>
+            <div class="actions">
+                <a class="tg-btn" href="https://t.me/fexzon_tech">
+                    <img src="assets/Telegram_logo.png" width="46px">
+                </a>
+                <a class="acc-btn" href="login.html" aria-label="My account">
+                    <img src="assets/user.png" width="16px">
+                </a>
+            </div>
+        </header>
 
-    <div class="nav-menu">
-        <!--Navigation-->
-        <nav class="menu">
-            <a href="#home">Home</a>
-            <a href="#product">Product</a>
-            <a href="#pc">PC Build</a>
-            <a href="#accessories">Accessories</a>
-            <a href="contact.html">Contact</a>
-        </nav>
+        <div class="nav-menu">
+            <!--Navigation-->
+            <nav class="menu">
+                <a href="#home"><img src="assets/house.png" alt="">Home</a>
+                <a href="#product"><img src="assets/folder.png" alt="">Product</a>
+                <a href="#pc"><img src="assets/streaming-tv-app.png" alt="">PC Build</a>
+                <a href="#accessories"><img src="assets/slack.png" alt="">Accessories</a>
+                <a href="contact.html"><img src="assets/form.png" alt="">Contact</a>
+            </nav>
+        </div>
     </div>
 
+    <p class="shop no-result hidden" id="no-result">No products found.</p>
+
     <main class="shop" id="home">
-        <h2 class="shop-title">Home - Popular Products</h2>
-        <p class="no-result hidden" id="no-result">No products found.</p>
+        <h2 class="shop-title">Home - Popular Product</h2>
 
         <div class="product-list">
 
             <div class="product-card">
-                <img class="product-img" src="assets/headphone.jpg" alt="StudioPro Wireless Headphones">
+                <img class="product-img" src="assets/products/headphone.jpg" alt="StudioPro Wireless Headphones">
                 <div class="product-info">
                     <p class="category">Audio</p>
                     <h3 class="product-name">StudioPro Wireless Headphones</h3>
@@ -64,7 +72,7 @@
             </div>
 
             <div class="product-card">
-                <div class="product-img placeholder"></div>
+                <img class="product-img" src="assets/products/keyboard.jpg" alt="RGB Mechanical Keyboard">
                 <div class="product-info">
                     <p class="category">Accessories</p>
                     <h3 class="product-name">RGB Mechanical Keyboard</h3>
@@ -74,7 +82,7 @@
             </div>
 
             <div class="product-card">
-                <div class="product-img placeholder"></div>
+                <img class="product-img" src="assets/products/mouse.jpg" alt="UltraLight Wireless Mouse">
                 <div class="product-info">
                     <p class="category">Gaming</p>
                     <h3 class="product-name">UltraLight Wireless Mouse</h3>
@@ -84,7 +92,7 @@
             </div>
 
             <div class="product-card">
-                <div class="product-img placeholder"></div>
+                <img class="product-img" src="assets/products/monitor.jpg" alt="27&quot; 165Hz Gaming Monitor">
                 <div class="product-info">
                     <p class="category">PC Build</p>
                     <h3 class="product-name">27" 165Hz Gaming Monitor</h3>
@@ -94,7 +102,7 @@
             </div>
 
             <div class="product-card">
-                <div class="product-img placeholder"></div>
+                <img class="product-img" src="assets/products/gpu.jpg" alt="RTX Graphics Card 8GB">
                 <div class="product-info">
                     <p class="category">PC Build</p>
                     <h3 class="product-name">RTX Graphics Card 8GB</h3>
@@ -104,7 +112,7 @@
             </div>
 
             <div class="product-card">
-                <div class="product-img placeholder"></div>
+                <img class="product-img" src="assets/products/watch.jpg" alt="FitTrack Smart Watch S2">
                 <div class="product-info">
                     <p class="category">Wearables</p>
                     <h3 class="product-name">FitTrack Smart Watch S2</h3>
@@ -116,11 +124,188 @@
         </div>
     </main>
 
-    <!--Search Funtion
+    <section class="shop" id="product">
+        <h2 class="shop-title">Product</h2>
+
+        <div class="product-list">
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/laptop.jpg" alt="15.6-inch Gaming Laptop">
+                <div class="product-info">
+                    <p class="category">Laptop</p>
+                    <h3 class="product-name">15.6-inch Gaming Laptop</h3>
+                    <p class="price">$999.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/phone.jpg" alt="5G Smartphone 128GB">
+                <div class="product-info">
+                    <p class="category">Phone</p>
+                    <h3 class="product-name">5G Smartphone 128GB</h3>
+                    <p class="price">$599.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/controller.jpg" alt="Wireless Game Controller">
+                <div class="product-info">
+                    <p class="category">Gaming</p>
+                    <h3 class="product-name">Wireless Game Controller</h3>
+                    <p class="price">$45.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/speaker.jpg" alt="Portable Bluetooth Speaker">
+                <div class="product-info">
+                    <p class="category">Audio</p>
+                    <h3 class="product-name">Portable Bluetooth Speaker</h3>
+                    <p class="price">$39.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="shop" id="pc">
+        <h2 class="shop-title">PC Build</h2>
+
+        <div class="product-list">
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/cpu.jpg" alt="6-Core Desktop Processor">
+                <div class="product-info">
+                    <p class="category">Processor</p>
+                    <h3 class="product-name">6-Core Desktop Processor</h3>
+                    <p class="price">$199.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/motherboard.jpg" alt="ATX Gaming Motherboard">
+                <div class="product-info">
+                    <p class="category">Motherboard</p>
+                    <h3 class="product-name">ATX Gaming Motherboard</h3>
+                    <p class="price">$159.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/ram.jpg" alt="16GB DDR5 RAM">
+                <div class="product-info">
+                    <p class="category">Memory</p>
+                    <h3 class="product-name">16GB DDR5 RAM</h3>
+                    <p class="price">$69.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/ssd.jpg" alt="500GB SATA SSD">
+                <div class="product-info">
+                    <p class="category">Storage</p>
+                    <h3 class="product-name">500GB SATA SSD</h3>
+                    <p class="price">$49.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/psu.jpg" alt="620W Power Supply">
+                <div class="product-info">
+                    <p class="category">Power Supply</p>
+                    <h3 class="product-name">620W Power Supply</h3>
+                    <p class="price">$79.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/case.jpg" alt="Gaming PC Tower">
+                <div class="product-info">
+                    <p class="category">PC Case</p>
+                    <h3 class="product-name">Gaming PC Tower</h3>
+                    <p class="price">$89.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/fan.jpg" alt="120mm Cooling Fan">
+                <div class="product-info">
+                    <p class="category">Cooling</p>
+                    <h3 class="product-name">120mm Cooling Fan</h3>
+                    <p class="price">$12.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="shop" id="accessories">
+        <h2 class="shop-title">Accessories</h2>
+
+        <div class="product-list">
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/earbuds.jpg" alt="Wireless Earbuds">
+                <div class="product-info">
+                    <p class="category">Audio</p>
+                    <h3 class="product-name">Wireless Earbuds</h3>
+                    <p class="price">$59.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/microphone.jpg" alt="USB Studio Microphone">
+                <div class="product-info">
+                    <p class="category">Audio</p>
+                    <h3 class="product-name">USB Studio Microphone</h3>
+                    <p class="price">$85.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/webcam.jpg" alt="Full HD 1080p Webcam">
+                <div class="product-info">
+                    <p class="category">Camera</p>
+                    <h3 class="product-name">Full HD 1080p Webcam</h3>
+                    <p class="price">$65.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="assets/products/usb.jpg" alt="USB Flash Drive">
+                <div class="product-info">
+                    <p class="category">Storage</p>
+                    <h3 class="product-name">USB Flash Drive</h3>
+                    <p class="price">$9.00</p>
+                    <button class="cart-btn" type="button">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <a class="to-top hidden" id="to-top" href="#top" aria-label="Back to top">↑</a>
+
+    <!--Search Funtion-->
     <script>
         const searchForm = document.querySelector(".search-box");
         const searchInput = document.querySelector(".search");
         const cards = document.querySelectorAll(".product-card");
+        const sections = document.querySelectorAll("main.shop, section.shop");
         const noResult = document.getElementById("no-result");
 
         function searchProducts() {
@@ -138,6 +323,14 @@
                 }
             });
 
+            sections.forEach(function (section) {
+                if (section.querySelector(".product-card:not(.hidden)")) {
+                    section.classList.remove("hidden");
+                } else {
+                    section.classList.add("hidden");
+                }
+            });
+
             if (found === 0) {
                 noResult.classList.remove("hidden");
             } else {
@@ -148,12 +341,24 @@
         searchForm.addEventListener("submit", function (event) {
             event.preventDefault();
             searchProducts();
-            document.getElementById("product").scrollIntoView();
+            window.scrollTo(0, 0);
         });
 
-        searchInput.addEventListener("input", searchProducts);
+        searchInput.addEventListener("input", function () {
+            searchProducts();
+            window.scrollTo(0, 0);
+        });
+
+        const toTop = document.getElementById("to-top");
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 300) {
+                toTop.classList.remove("hidden");
+            } else {
+                toTop.classList.add("hidden");
+            }
+        });
     </script>
-    -->
 </body>
 
 </html>
