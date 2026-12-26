@@ -111,7 +111,8 @@ header {
   filter: brightness(0) invert(51%) sepia(17%) saturate(190%) hue-rotate(183deg) brightness(150%);
 }
 
-.menu a:hover {
+.menu a:hover,
+.menu a.active {
   filter: brightness(0) invert(56%) sepia(81%) saturate(435%) hue-rotate(11deg) brightness(120%);
 }
 
@@ -366,27 +367,155 @@ a {
 }
 
 .member {
-  display: block;
-  padding: 10px;
+  margin: 30px 50px;
+  padding: 18px 25px 30px;
   border: 1px solid var(--text);
-  border-radius: 10px;
-  margin-top: 25px;
-  margin-left: 12px;
-  margin-right: 12px;
+  border-radius: 20px;
   background: var(--box);
 }
+
 .team-text {
-  top: 10px;
-  font-family: Inter, sans-serif;
-  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 6px;
+  color: var(--white);
+  font-size: 26px;
 }
+
+.team-info {
+  margin: 0;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 400;
+}
+
 #team-icon {
-  filter: brightness(0) invert(51%) sepia(17%) saturate(190%) hue-rotate(183deg) brightness(150%);
   filter: brightness(0) invert(56%) sepia(81%) saturate(435%) hue-rotate(11deg) brightness(120%);
 }
+
+.dot {
+  display: flex;
+  gap: 6px;
+}
+
 .dot img {
   width: 12px;
 }
+
+.team-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.team-card {
+  width: 220px;
+  padding: 25px 15px;
+  background: #141b2d;
+  border: 1px solid #33415f;
+  border-radius: 15px;
+  text-align: center;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.team-card:hover {
+  border-color: var(--primary);
+}
+
+.team-photo {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 3px solid var(--primary);
+  border-radius: 50%;
+}
+
+.team-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.team-card h3 {
+  margin: 15px 0 4px;
+  color: var(--white);
+  font-size: 18px;
+}
+
+.team-card p {
+  margin: 0 0 18px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.team-btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid var(--primary);
+  border-radius: 50px;
+  color: var(--primary);
+  font-size: 14px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.team-btn:hover {
+  background: var(--primary);
+  color: var(--secondary);
+}
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.contact-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 24px;
+  background: var(--primary);
+  border-radius: 50px;
+  color: var(--secondary);
+  font-size: 16px;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.contact-btn:hover {
+  background: var(--dark-yellow);
+}
+
+.contact-btn:active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 700px) {
+  .member {
+    margin: 20px 12px;
+    padding: 15px 15px 20px;
+  }
+
+  .contact-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .team-card {
+    width: 100%;
+  }
+}
+
 .pf {
   display: inline-block;
 }
