@@ -46,9 +46,32 @@
             <!--Navigation-->
             <nav class="menu">
                 <a href="#home"><img src="assets/house.png" alt="">Home</a>
-                <a href="#product"><img src="assets/folder.png" alt="">Product</a>
-                <a href="#pc"><img src="assets/streaming-tv-app.png" alt="">PC Build</a>
-                <a href="#accessories"><img src="assets/slack.png" alt="">Accessories</a>
+                <div class="menu-item">
+                    <a class="menu-link" href="#product"><img src="assets/folder.png" alt="">Product<img class="arrow" src="assets/angle-small-down.png" alt=""></a>
+                    <ul class="menu-draw">
+                        <li><a href="#product">All Products</a></li>
+                        <li><a href="#laptop">Laptop</a></li>
+                        <li><a href="#phone">Phone</a></li>
+                    </ul>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link" href="#pc"><img src="assets/streaming-tv-app.png" alt="">PC Build<img class="arrow" src="assets/angle-small-down.png" alt=""></a>
+                    <ul class="menu-draw">
+                        <li><a href="#under-3k">Under $3,000</a></li>
+                        <li><a href="#under-4k">Under $4,000</a></li>
+                        <li><a href="#under-6k">Under $6,000</a></li>
+                        <li><a href="#under-7k">Under $7,000</a></li>
+                        <li><a href="#under-10k">Under $10,000</a></li>
+                    </ul>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link" href="#accessories"><img src="assets/slack.png" alt="">Accessories<img class="arrow" src="assets/angle-small-down.png" alt=""></a>
+                    <ul class="menu-draw">
+                        <li><a href="#accessories">All Accessories</a></li>
+                        <li><a href="#earbuds">Earbuds</a></li>
+                        <li><a href="#webcam">Webcam</a></li>
+                    </ul>
+                </div>
                 <a href="contact.html"><img src="assets/form.png" alt="">Contact</a>
             </nav>
         </div>
@@ -129,7 +152,7 @@
 
         <div class="product-list">
 
-            <div class="product-card">
+            <div class="product-card" id="laptop">
                 <img class="product-img" src="assets/products/laptop.jpg" alt="15.6-inch Gaming Laptop">
                 <div class="product-info">
                     <p class="category">Laptop</p>
@@ -139,7 +162,7 @@
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" id="phone">
                 <img class="product-img" src="assets/products/phone.jpg" alt="5G Smartphone 128GB">
                 <div class="product-info">
                     <p class="category">Phone</p>
@@ -149,7 +172,7 @@
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" id="controller">
                 <img class="product-img" src="assets/products/controller.jpg" alt="Wireless Game Controller">
                 <div class="product-info">
                     <p class="category">Gaming</p>
@@ -159,7 +182,7 @@
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" id="speaker">
                 <img class="product-img" src="assets/products/speaker.jpg" alt="Portable Bluetooth Speaker">
                 <div class="product-info">
                     <p class="category">Audio</p>
@@ -172,90 +195,670 @@
         </div>
     </section>
 
-    <section class="shop" id="pc">
-        <h2 class="shop-title">PC Build</h2>
+    <div id="pc">
+        <section class="shop" id="under-3k">
+            <h2 class="shop-title">PC Build - Under $3,000</h2>
 
-        <div class="product-list">
+            <div class="product-list">
 
-            <div class="product-card">
-                <img class="product-img" src="assets/products/cpu.jpg" alt="6-Core Desktop Processor">
-                <div class="product-info">
-                    <p class="category">Processor</p>
-                    <h3 class="product-name">6-Core Desktop Processor</h3>
-                    <p class="price">$199.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card" id="pc-1349">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-1349.webp" alt="RTX 3050 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 3050 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 5 5500</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 3050</li>
+                            <li><b>RAM:</b> 16GB DDR4</li>
+                            <li><b>SSD:</b> 500GB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B550M AM4 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Air Cooler</li>
+                            <li><b>Power:</b> 650W</li>
+                            <li><b>Case:</b> Thermaltake 270 View</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$1,349.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card">
-                <img class="product-img" src="assets/products/motherboard.jpg" alt="ATX Gaming Motherboard">
-                <div class="product-info">
-                    <p class="category">Motherboard</p>
-                    <h3 class="product-name">ATX Gaming Motherboard</h3>
-                    <p class="price">$159.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card" id="pc-1799">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-1799.webp" alt="RTX 5050 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5050 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 5 5500</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5050 8GB</li>
+                            <li><b>RAM:</b> 32GB DDR4</li>
+                            <li><b>SSD:</b> 1TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B550M AM4 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Air Cooler</li>
+                            <li><b>Power:</b> 650W</li>
+                            <li><b>Case:</b> Lian Li V100R Mini</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$1,799.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card">
-                <img class="product-img" src="assets/products/ram.jpg" alt="16GB DDR5 RAM">
-                <div class="product-info">
-                    <p class="category">Memory</p>
-                    <h3 class="product-name">16GB DDR5 RAM</h3>
-                    <p class="price">$69.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card" id="pc-1999">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-1999.webp" alt="RTX 5060 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5060 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 5700</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5060 8GB</li>
+                            <li><b>RAM:</b> 32GB DDR4</li>
+                            <li><b>SSD:</b> 500GB SSD NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B550 AM4 - Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> RGB Air Cooler</li>
+                            <li><b>Power:</b> 650W Bronze</li>
+                            <li><b>Case:</b> Lian Li V100R Mini</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$1,999.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card">
-                <img class="product-img" src="assets/products/ssd.jpg" alt="500GB SATA SSD">
-                <div class="product-info">
-                    <p class="category">Storage</p>
-                    <h3 class="product-name">500GB SATA SSD</h3>
-                    <p class="price">$49.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card" id="pc-2199">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-2199.webp" alt="RTX 5060 Ti Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5060 Ti Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD RYZEN 7 5700</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5060 Ti 8GB</li>
+                            <li><b>RAM:</b> 32GB DDR4</li>
+                            <li><b>SSD:</b> 1TB SSD NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B550 AM4 - Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> RGB Air Cooler</li>
+                            <li><b>Power:</b> 650W Bronze</li>
+                            <li><b>Case:</b> Thermaltake 270 View</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$2,199.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card">
-                <img class="product-img" src="assets/products/psu.jpg" alt="620W Power Supply">
-                <div class="product-info">
-                    <p class="category">Power Supply</p>
-                    <h3 class="product-name">620W Power Supply</h3>
-                    <p class="price">$79.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card" id="pc-2549">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-2549.webp" alt="RTX 5060 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5060 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 5 7600X</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5060 8GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 1TB SSD NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Air Cooler</li>
+                            <li><b>Power:</b> 650W</li>
+                            <li><b>Case:</b> Thermaltake 270 View</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$2,549.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card">
-                <img class="product-img" src="assets/products/case.jpg" alt="Gaming PC Tower">
-                <div class="product-info">
-                    <p class="category">PC Case</p>
-                    <h3 class="product-name">Gaming PC Tower</h3>
-                    <p class="price">$89.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card" id="pc-2849">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-2849.webp" alt="RTX 5060 Ti Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5060 Ti Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 9700X</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5060 Ti 8GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 1TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Air Cooler</li>
+                            <li><b>Power:</b> 650W</li>
+                            <li><b>Case:</b> Thermaltake 270 View</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$2,849.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card">
-                <img class="product-img" src="assets/products/fan.jpg" alt="120mm Cooling Fan">
-                <div class="product-info">
-                    <p class="category">Cooling</p>
-                    <h3 class="product-name">120mm Cooling Fan</h3>
-                    <p class="price">$12.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+            </div>
+        </section>
+
+        <section class="shop" id="under-4k">
+            <h2 class="shop-title">PC Build - Under $4,000</h2>
+
+            <div class="product-list">
+
+                <div class="product-card" id="pc-3099">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-3099.webp" alt="RX 9060 XT Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RX 9060 XT Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 5 9600X</li>
+                            <li><b>GPU:</b> AMD Radeon RX 9060 XT White 16GB</li>
+                            <li><b>RAM:</b> 32GB DDR5 RAM</li>
+                            <li><b>SSD:</b> 1TB NVMe SSD</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Thermalright Assassin X 120R Digital ARGB White CPU Cooler White</li>
+                            <li><b>Power:</b> 650W</li>
+                            <li><b>Case:</b> Thermaltake 270 View White</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$3,099.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
                 </div>
-            </div>
 
-        </div>
-    </section>
+                <div class="product-card" id="pc-3199">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-3199.webp" alt="RX 9070 GRE Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RX 9070 GRE Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
+                            <li><b>GPU:</b> AMD Radeon RX 9070 GRE 12GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 1TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Dual-Tower Air Cooler</li>
+                            <li><b>Power:</b> 850W</li>
+                            <li><b>Case:</b> Lian Li</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$3,199.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-3299">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-3299.webp" alt="RX 9060 XT Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RX 9060 XT Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 9700X</li>
+                            <li><b>GPU:</b> AMD Radeon 9060 XT 16GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 1TB NVMe SSD</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Thermalright Assassin X 120R Digital ARGB White CPU Cooler</li>
+                            <li><b>Power:</b> 650W</li>
+                            <li><b>Case:</b> Thermaltake 270 View White</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$3,299.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-3499">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-3499.webp" alt="RTX 5070 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5070 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 9700X</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5070 12GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 1TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Air Cooler</li>
+                            <li><b>Power:</b> 750W</li>
+                            <li><b>Case:</b> Thermaltake 270 View</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$3,499.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-3899">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-3899.webp" alt="RX 9070 XT Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RX 9070 XT Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 9850X3D</li>
+                            <li><b>GPU:</b> AMD Radeon RX 9070 XT 16GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 1TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B850 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 360MM AIO</li>
+                            <li><b>Power:</b> 850W</li>
+                            <li><b>Case:</b> Asus A31 RGB Case</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$3,899.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="shop" id="under-6k">
+            <h2 class="shop-title">PC Build - Under $6,000</h2>
+
+            <div class="product-list">
+
+                <div class="product-card" id="pc-5299">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-5299.webp" alt="RTX 5070 Ti Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5070 Ti Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5070 Ti</li>
+                            <li><b>RAM:</b> 64GB DDR5</li>
+                            <li><b>SSD:</b> 2TB SSD NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 240MM AIO BLACK</li>
+                            <li><b>Power:</b> 850W 80 Plus Gold</li>
+                            <li><b>Case:</b> NZXT H5 FLOW BLACK</li>
+                            <li><b>OS:</b> Windows 11 Pro</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$5,299.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-5699">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-5699.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 9850X3D</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 2TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B850 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 360MM AIO</li>
+                            <li><b>Power:</b> 850W</li>
+                            <li><b>Case:</b> Jonsbo TK-3 Curved Glass</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$5,699.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-5799">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-5799.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 9800X3D</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 2TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 240MM AIO</li>
+                            <li><b>Power:</b> 850W</li>
+                            <li><b>Case:</b> NZXT H5 RGB</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$5,799.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="shop" id="under-7k">
+            <h2 class="shop-title">PC Build - Under $7,000</h2>
+
+            <div class="product-list">
+
+                <div class="product-card" id="pc-6099">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-6099.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> Intel Core Ultra 9 285K</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 2TB SSD NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> Z890 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 360MM AIO BLACK</li>
+                            <li><b>Power:</b> 850W</li>
+                            <li><b>Case:</b> NZXT H6</li>
+                            <li><b>OS:</b> Windows 11 Pro</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$6,099.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-6599">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-6599.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 9800X3D</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
+                            <li><b>RAM:</b> 64GB DDR5</li>
+                            <li><b>SSD:</b> 2TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 360MM AIO</li>
+                            <li><b>Power:</b> 850W</li>
+                            <li><b>Case:</b> NZXT H6 Flow RGB Case</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            </ul>
+                        </details>
+                        <p class="price">$6,599.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="shop" id="under-10k">
+            <h2 class="shop-title">PC Build - Under $10,000</h2>
+
+            <div class="product-list">
+
+                <div class="product-card" id="pc-9499">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-9499.webp" alt="RTX 5090 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 2TB NVMe SSD</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> X870 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 240MM AIO</li>
+                            <li><b>Power:</b> 1000W</li>
+                            <li><b>Case:</b> NZXT H5 Flow 2024</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$9,499.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-9599">
+                    <div class="product-img pc-img placeholder">Photo coming soon</div>
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
+                            <li><b>RAM:</b> 32GB DDR5</li>
+                            <li><b>SSD:</b> 2TB NVMe SSD</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 360 MM AIO</li>
+                            <li><b>Power:</b> 1000W</li>
+                            <li><b>Case:</b> NZXT H6 Flow</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$9,599.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-9699">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-9699.webp" alt="RTX 5090 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
+                            <li><b>RAM:</b> 64GB DDR5</li>
+                            <li><b>SSD:</b> 2TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> X870 AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 240MM AIO</li>
+                            <li><b>Power:</b> 1000W</li>
+                            <li><b>Case:</b> NZXT H5 RGB</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                            </ul>
+                        </details>
+                        <p class="price">$9,699.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="pc-9799">
+                    <img class="product-img pc-img" src="assets/pc-build/pc-9799.webp" alt="RTX 5090 Gaming PC" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">PC Build</p>
+                        <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <ul class="specs">
+                            <li><b>CPU:</b> Intel Core Ultra 9 285K</li>
+                            <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
+                            <li><b>RAM:</b> 64GB DDR5</li>
+                            <li><b>SSD:</b> 2TB SSD M.2 NVME</li>
+                        </ul>
+                        <details class="specs">
+                            <summary>More details</summary>
+                            <ul>
+                            <li><b>Motherboard:</b> Z890 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> 360MM AIO</li>
+                            <li><b>Power:</b> 1000W</li>
+                            <li><b>Case:</b> NZXT H6 Flow RGB Case</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            </ul>
+                        </details>
+                        <p class="price">$9,799.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="shop" id="parts">
+            <h2 class="shop-title">PC Parts</h2>
+
+            <div class="product-list">
+
+                <div class="product-card" id="cpu">
+                    <img class="product-img" src="assets/products/cpu.jpg" alt="6-Core Desktop Processor">
+                    <div class="product-info">
+                        <p class="category">Processor</p>
+                        <h3 class="product-name">6-Core Desktop Processor</h3>
+                        <p class="price">$199.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="motherboard">
+                    <img class="product-img" src="assets/products/motherboard.jpg" alt="ATX Gaming Motherboard">
+                    <div class="product-info">
+                        <p class="category">Motherboard</p>
+                        <h3 class="product-name">ATX Gaming Motherboard</h3>
+                        <p class="price">$159.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="ram">
+                    <img class="product-img" src="assets/products/ram.jpg" alt="16GB DDR5 RAM">
+                    <div class="product-info">
+                        <p class="category">Memory</p>
+                        <h3 class="product-name">16GB DDR5 RAM</h3>
+                        <p class="price">$69.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="ssd">
+                    <img class="product-img" src="assets/products/ssd.jpg" alt="500GB SATA SSD">
+                    <div class="product-info">
+                        <p class="category">Storage</p>
+                        <h3 class="product-name">500GB SATA SSD</h3>
+                        <p class="price">$49.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="psu">
+                    <img class="product-img" src="assets/products/psu.jpg" alt="620W Power Supply">
+                    <div class="product-info">
+                        <p class="category">Power Supply</p>
+                        <h3 class="product-name">620W Power Supply</h3>
+                        <p class="price">$79.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="case">
+                    <img class="product-img" src="assets/products/case.jpg" alt="Gaming PC Tower">
+                    <div class="product-info">
+                        <p class="category">PC Case</p>
+                        <h3 class="product-name">Gaming PC Tower</h3>
+                        <p class="price">$89.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" id="fan">
+                    <img class="product-img" src="assets/products/fan.jpg" alt="120mm Cooling Fan">
+                    <div class="product-info">
+                        <p class="category">Cooling</p>
+                        <h3 class="product-name">120mm Cooling Fan</h3>
+                        <p class="price">$12.00</p>
+                        <button class="cart-btn" type="button">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
 
     <section class="shop" id="accessories">
         <h2 class="shop-title">Accessories</h2>
 
         <div class="product-list">
 
-            <div class="product-card">
+            <div class="product-card" id="earbuds">
                 <img class="product-img" src="assets/products/earbuds.jpg" alt="Wireless Earbuds">
                 <div class="product-info">
                     <p class="category">Audio</p>
@@ -265,7 +868,7 @@
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" id="microphone">
                 <img class="product-img" src="assets/products/microphone.jpg" alt="USB Studio Microphone">
                 <div class="product-info">
                     <p class="category">Audio</p>
@@ -275,7 +878,7 @@
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" id="webcam">
                 <img class="product-img" src="assets/products/webcam.jpg" alt="Full HD 1080p Webcam">
                 <div class="product-info">
                     <p class="category">Camera</p>
@@ -285,7 +888,7 @@
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" id="usb">
                 <img class="product-img" src="assets/products/usb.jpg" alt="USB Flash Drive">
                 <div class="product-info">
                     <p class="category">Storage</p>
@@ -347,6 +950,42 @@
         searchInput.addEventListener("input", function () {
             searchProducts();
             window.scrollTo(0, 0);
+        });
+
+        const menuItems = document.querySelectorAll(".menu-item");
+
+        function closeMenus() {
+            menuItems.forEach(function (item) {
+                item.classList.remove("open");
+            });
+        }
+
+        menuItems.forEach(function (item) {
+            item.querySelector(".menu-link").addEventListener("click", function (event) {
+                if (window.matchMedia("(hover: none)").matches) {
+                    event.preventDefault();
+                    const isOpen = item.classList.contains("open");
+                    closeMenus();
+
+                    if (!isOpen) {
+                        item.classList.add("open");
+                    }
+                }
+            });
+        });
+
+        document.querySelectorAll(".menu-draw a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                searchInput.value = "";
+                searchProducts();
+                closeMenus();
+            });
+        });
+
+        document.addEventListener("click", function (event) {
+            if (!event.target.closest(".menu-item")) {
+                closeMenus();
+            }
         });
 
         const toTop = document.getElementById("to-top");

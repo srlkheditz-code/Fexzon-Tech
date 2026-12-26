@@ -119,6 +119,70 @@ header {
   filter: brightness(0) invert(56%) sepia(81%) saturate(435%) hue-rotate(11deg) brightness(120%);
 }
 
+.menu-item {
+  position: relative;
+}
+
+.menu .arrow {
+  width: 16px;
+  height: 16px;
+  transition: rotate 0.2s;
+}
+
+@media (max-width: 700px) {
+  .arrow {
+    display: none;
+  }
+}
+.menu-draw {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: var(--box);
+  border: 1px solid var(--text);
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.menu .menu-draw a {
+  display: block;
+  padding: 9px 12px;
+  border: none;
+  font-size: 15px;
+}
+
+.menu-draw li {
+  border-radius: 6px;
+}
+
+.menu-draw li:hover {
+  background: #141b2d;
+}
+
+.menu-item.open .menu-draw,
+.menu-item:has(:focus-visible) .menu-draw {
+  display: block;
+}
+
+.menu-item.open .arrow {
+  rotate: 180deg;
+}
+
+@media (hover: hover) {
+  .menu-item:hover .menu-draw {
+    display: block;
+  }
+
+  .menu-item:hover .arrow {
+    rotate: 180deg;
+  }
+}
+
 .search-box {
   display: flex;
   position: relative;
@@ -285,6 +349,19 @@ a {
     flex-direction: column;
     gap: 4px;
     font-size: 12px;
+  }
+
+  .menu .arrow {
+    position: absolute;
+    top: 8px;
+    right: 0;
+    width: 14px;
+    height: 14px;
+  }
+
+  .menu-item:nth-child(4) .menu-draw {
+    left: auto;
+    right: -40px;
   }
 }
 
@@ -520,12 +597,49 @@ a {
   flex-direction: column;
 }
 
+.product-card:target {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary);
+}
+
 .product-img {
   display: block;
   width: 100%;
   height: 160px;
   object-fit: cover;
   border-bottom: 1px solid white;
+}
+
+.pc-img {
+  height: 230px;
+  padding: 12px;
+  object-fit: contain;
+  background: #141b2d;
+}
+
+.specs {
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.specs b {
+  color: var(--white);
+}
+
+.specs ul {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.specs summary {
+  color: var(--primary);
+  cursor: pointer;
 }
 
 .placeholder {
