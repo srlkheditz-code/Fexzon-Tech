@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fexon - Tech</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" media="print" onload="this.media='all'">
     <link rel="icon" type="image/png" href="assets/fexzon.png">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -27,7 +27,7 @@
             </div>
             <form class="search-box" action="#" method="get" role="search">
                 <input class="search" type="search" name="q" placeholder="Search..."
-                    aria-label="Search through site content" autocomplete="off">
+                    aria-label="Search through site content">
                 <button class="search-btn" type="submit" aria-label="submit-search">
                     <img class="search-icon" src="assets/search-icon.png" alt="search" width="16px">
                 </button>
@@ -47,15 +47,17 @@
             <nav class="menu">
                 <a href="#home"><img src="assets/house.png" alt="">Home</a>
                 <div class="menu-item">
-                    <a class="menu-link" href="#product"><img src="assets/folder.png" alt="">Product<img class="arrow" src="assets/angle-small-down.png" alt=""></a>
+                    <a class="menu-link" href="#product"><img src="assets/folder.png" alt="">Product<img class="arrow"
+                            src="assets/angle-small-down.png" alt=""></a>
                     <ul class="menu-draw">
-                        <li><a href="#product">All Products</a></li>
-                        <li><a href="#laptop">Laptop</a></li>
-                        <li><a href="#phone">Phone</a></li>
+                        <li><a href="#product">Laptop</a></li>
+                        <li><a href="#asus">ASUS</a></li>
+                        <li><a href="#msi">MSI</a></li>
                     </ul>
                 </div>
                 <div class="menu-item">
-                    <a class="menu-link" href="#pc"><img src="assets/streaming-tv-app.png" alt="">PC Build<img class="arrow" src="assets/angle-small-down.png" alt=""></a>
+                    <a class="menu-link" href="#pc"><img src="assets/streaming-tv-app.png" alt="">PC Build<img
+                            class="arrow" src="assets/angle-small-down.png" alt=""></a>
                     <ul class="menu-draw">
                         <li><a href="#under-3k">Under $3,000</a></li>
                         <li><a href="#under-4k">Under $4,000</a></li>
@@ -65,11 +67,12 @@
                     </ul>
                 </div>
                 <div class="menu-item">
-                    <a class="menu-link" href="#accessories"><img src="assets/slack.png" alt="">Accessories<img class="arrow" src="assets/angle-small-down.png" alt=""></a>
+                    <a class="menu-link" href="#accessories"><img src="assets/slack.png" alt="">Accessories<img
+                            class="arrow" src="assets/angle-small-down.png" alt=""></a>
                     <ul class="menu-draw">
-                        <li><a href="#accessories">All Accessories</a></li>
-                        <li><a href="#earbuds">Earbuds</a></li>
-                        <li><a href="#webcam">Webcam</a></li>
+                        <li><a href="#ssd">External SSD</a></li>
+                        <li><a href="#headphones">Headphones</a></li>
+                        <li><a href="#cooling">Cooling Pads</a></li>
                     </ul>
                 </div>
                 <a href="contact.html"><img src="assets/form.png" alt="">Contact</a>
@@ -85,115 +88,454 @@
         <div class="product-list">
 
             <div class="product-card">
-                <img class="product-img" src="assets/products/headphone.jpg" alt="StudioPro Wireless Headphones">
+                <div class="slider">
+                    <div class="slides">
+                        <img class="show" src="assets/laptops/asus-gaming-1.jpg" alt="ASUS ROG Strix G16 G614PM" loading="lazy">
+                        <img src="assets/laptops/asus-gaming-2.jpg" alt="ASUS ROG Strix G16 G614PR" loading="lazy">
+                        <img src="assets/laptops/asus-gaming-3.jpg" alt="ASUS ROG Strix G18" loading="lazy">
+                        <img src="assets/laptops/asus-gaming-4.jpg" alt="ASUS ROG Zephyrus G16" loading="lazy">
+                        <img src="assets/laptops/asus-gaming-5.jpg" alt="ASUS ROG Strix G16 G614PP" loading="lazy">
+                    </div>
+                    <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                    <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                    <span class="slide-count">1 / 5</span>
+                </div>
                 <div class="product-info">
-                    <p class="category">Audio</p>
-                    <h3 class="product-name">StudioPro Wireless Headphones</h3>
-                    <p class="price">$89.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                    <p class="category">Gaming Laptop</p>
+                    <h3 class="product-name">ASUS ROG Gaming</h3>
+                    <p class="rating">★★★★☆ <span>(4.6)</span></p>
+                    <p class="slide-name">ASUS ROG Strix G16 G614PM</p>
+                    <details class="specs">
+                        <summary>All 5 models</summary>
+                        <ul>
+                            <li>ASUS ROG Strix G16 G614PM</li>
+                            <li>ASUS ROG Strix G16 G614PR</li>
+                            <li>ASUS ROG Strix G18</li>
+                            <li>ASUS ROG Zephyrus G16</li>
+                            <li>ASUS ROG Strix G16 G614PP</li>
+                        </ul>
+                    </details>
+                    <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                 </div>
             </div>
 
             <div class="product-card">
-                <img class="product-img" src="assets/products/keyboard.jpg" alt="RGB Mechanical Keyboard">
-                <div class="product-info">
-                    <p class="category">Accessories</p>
-                    <h3 class="product-name">RGB Mechanical Keyboard</h3>
-                    <p class="price">$75.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="slider pc-slider">
+                    <div class="slides">
+                        <img class="show" src="assets/pc-build/photo-16.webp" alt="RTX 5060 Gaming PC photo 1" loading="lazy">
+                        <img src="assets/pc-build/photo-17.webp" alt="RTX 5060 Gaming PC photo 2" loading="lazy">
+                        <img src="assets/pc-build/photo-18.webp" alt="RTX 5060 Gaming PC photo 3" loading="lazy">
+                        <img src="assets/pc-build/photo-19.webp" alt="RTX 5060 Gaming PC photo 4" loading="lazy">
+                        <img src="assets/pc-build/photo-20.webp" alt="RTX 5060 Gaming PC photo 5" loading="lazy">
+                        <img src="assets/pc-build/photo-21.webp" alt="RTX 5060 Gaming PC photo 6" loading="lazy">
+                        <img src="assets/pc-build/photo-22.webp" alt="RTX 5060 Gaming PC photo 7" loading="lazy">
+                        <img src="assets/pc-build/photo-23.webp" alt="RTX 5060 Gaming PC photo 8" loading="lazy">
+                        <img src="assets/pc-build/photo-24.webp" alt="RTX 5060 Gaming PC photo 9" loading="lazy">
+                        <img src="assets/pc-build/photo-25.webp" alt="RTX 5060 Gaming PC photo 10" loading="lazy">
+                    </div>
+                    <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                    <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                    <span class="slide-count">1 / 10</span>
                 </div>
-            </div>
-
-            <div class="product-card">
-                <img class="product-img" src="assets/products/mouse.jpg" alt="UltraLight Wireless Mouse">
-                <div class="product-info">
-                    <p class="category">Gaming</p>
-                    <h3 class="product-name">UltraLight Wireless Mouse</h3>
-                    <p class="price">$55.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img class="product-img" src="assets/products/monitor.jpg" alt="27&quot; 165Hz Gaming Monitor">
                 <div class="product-info">
                     <p class="category">PC Build</p>
-                    <h3 class="product-name">27" 165Hz Gaming Monitor</h3>
-                    <p class="price">$229.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                    <h3 class="product-name">RTX 5060 Gaming PC</h3>
+                    <p class="rating">★★★★☆ <span>(4.6)</span></p>
+                    <ul class="specs">
+                        <li><b>CPU:</b> AMD Ryzen 7 5700</li>
+                        <li><b>GPU:</b> NVIDIA GeForce RTX 5060 8GB</li>
+                        <li><b>RAM:</b> 32GB DDR4</li>
+                        <li><b>SSD:</b> 500GB SSD NVME</li>
+                    </ul>
+                    <details class="specs">
+                        <summary>More details</summary>
+                        <ul>
+                            <li><b>Motherboard:</b> B550 AM4 - Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> RGB Air Cooler</li>
+                            <li><b>Power:</b> 650W Bronze</li>
+                            <li><b>Case:</b> Lian Li V100R Mini</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                        </ul>
+                    </details>
+                    <p class="price">$1,999.00</p>
+                    <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                 </div>
             </div>
 
             <div class="product-card">
-                <img class="product-img" src="assets/products/gpu.jpg" alt="RTX Graphics Card 8GB">
+                <div class="slider">
+                    <div class="slides">
+                        <img class="show" src="assets/laptops/msi-gaming-1.jpg" alt="MSI Crosshair 16 E14WEK" loading="lazy">
+                        <img src="assets/laptops/msi-gaming-2.jpg" alt="MSI Crosshair 16 E14WFK" loading="lazy">
+                        <img src="assets/laptops/msi-gaming-3.jpg" alt="MSI Crosshair A16" loading="lazy">
+                        <img src="assets/laptops/msi-gaming-4.jpg" alt="MSI Cyborg 15" loading="lazy">
+                        <img src="assets/laptops/msi-gaming-5.jpg" alt="MSI Raider 16 HX" loading="lazy">
+                    </div>
+                    <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                    <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                    <span class="slide-count">1 / 5</span>
+                </div>
+                <div class="product-info">
+                    <p class="category">Gaming Laptop</p>
+                    <h3 class="product-name">MSI Gaming</h3>
+                    <p class="rating">★★★★☆ <span>(4.7)</span></p>
+                    <p class="slide-name">MSI Crosshair 16 E14WEK</p>
+                    <details class="specs">
+                        <summary>All 5 models</summary>
+                        <ul>
+                            <li>MSI Crosshair 16 E14WEK</li>
+                            <li>MSI Crosshair 16 E14WFK</li>
+                            <li>MSI Crosshair A16</li>
+                            <li>MSI Cyborg 15</li>
+                            <li>MSI Raider 16 HX</li>
+                        </ul>
+                    </details>
+                    <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="slider pc-slider">
+                    <div class="slides">
+                        <img class="show" src="assets/pc-build/photo-12.webp" alt="RTX 5070 Gaming PC photo 1" loading="lazy">
+                        <img src="assets/pc-build/photo-13.webp" alt="RTX 5070 Gaming PC photo 2" loading="lazy">
+                        <img src="assets/pc-build/photo-14.webp" alt="RTX 5070 Gaming PC photo 3" loading="lazy">
+                        <img src="assets/pc-build/photo-15.webp" alt="RTX 5070 Gaming PC photo 4" loading="lazy">
+                        <img src="assets/pc-build/photo-08.webp" alt="RTX 5070 Gaming PC photo 5" loading="lazy">
+                        <img src="assets/pc-build/photo-09.webp" alt="RTX 5070 Gaming PC photo 6" loading="lazy">
+                        <img src="assets/pc-build/photo-10.webp" alt="RTX 5070 Gaming PC photo 7" loading="lazy">
+                        <img src="assets/pc-build/photo-11.webp" alt="RTX 5070 Gaming PC photo 8" loading="lazy">
+                    </div>
+                    <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                    <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                    <span class="slide-count">1 / 8</span>
+                </div>
                 <div class="product-info">
                     <p class="category">PC Build</p>
-                    <h3 class="product-name">RTX Graphics Card 8GB</h3>
-                    <p class="price">$399.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                    <h3 class="product-name">RTX 5070 Gaming PC</h3>
+                    <p class="rating">★★★★☆ <span>(4.3)</span></p>
+                    <ul class="specs">
+                        <li><b>CPU:</b> AMD Ryzen 7 9700X</li>
+                        <li><b>GPU:</b> NVIDIA GeForce RTX 5070 12GB</li>
+                        <li><b>RAM:</b> 32GB DDR5</li>
+                        <li><b>SSD:</b> 1TB SSD M.2 NVME</li>
+                    </ul>
+                    <details class="specs">
+                        <summary>More details</summary>
+                        <ul>
+                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                            <li><b>Cooler:</b> Air Cooler</li>
+                            <li><b>Power:</b> 750W</li>
+                            <li><b>Case:</b> Thermaltake 270 View</li>
+                            <li><b>OS:</b> Windows 11 PRO</li>
+                            <li><b>Warranty:</b> 3 years</li>
+                        </ul>
+                    </details>
+                    <p class="price">$3,499.00</p>
+                    <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                 </div>
             </div>
 
             <div class="product-card">
-                <img class="product-img" src="assets/products/watch.jpg" alt="FitTrack Smart Watch S2">
+                <div class="slider">
+                    <div class="slides">
+                        <img class="show" src="assets/accessories/samsung-1.webp" alt="Samsung T7 Portable SSD (1TB)" loading="lazy">
+                        <img src="assets/accessories/samsung-2.webp" alt="Samsung T7 Shield Portable SSD (1TB)" loading="lazy">
+                        <img src="assets/accessories/samsung-3.webp" alt="Samsung T9 Portable SSD (1TB)" loading="lazy">
+                        <img src="assets/accessories/samsung-4.webp" alt="Samsung T7 Shield Portable SSD (2TB)" loading="lazy">
+                        <img src="assets/accessories/samsung-5.webp" alt="Samsung T9 Portable SSD (2TB)" loading="lazy">
+                    </div>
+                    <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                    <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                    <span class="slide-count">1 / 5</span>
+                </div>
                 <div class="product-info">
-                    <p class="category">Wearables</p>
-                    <h3 class="product-name">FitTrack Smart Watch S2</h3>
-                    <p class="price">$149.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                    <p class="category">External SSD</p>
+                    <h3 class="product-name">Samsung Portable SSD</h3>
+                    <p class="rating">★★★★☆ <span>(4.5)</span></p>
+                    <div class="options">
+                        <div class="option show">
+                            <p class="slide-name">Samsung T7 Portable SSD (1TB)</p>
+                            <p class="price">$229.99</p>
+                            <ul class="specs">
+                                <li><b>Capacity:</b> 1TB</li>
+                                <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                <li>USB 3.2 Gen 2</li>
+                                <li>AES 256-bit hardware encryption</li>
+                                <li>Drop resistance up to 2 metres</li>
+                            </ul>
+                        </div>
+                        <div class="option">
+                            <p class="slide-name">Samsung T7 Shield Portable SSD (1TB)</p>
+                            <p class="price">$287.99</p>
+                            <ul class="specs">
+                                <li><b>Capacity:</b> 1TB</li>
+                                <li>Best for Durability</li>
+                                <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                <li>USB 3.2 Gen 2</li>
+                                <li>IP65 water and dust resistance</li>
+                                <li>Drop resistance up to 3 metres</li>
+                            </ul>
+                        </div>
+                        <div class="option">
+                            <p class="slide-name">Samsung T9 Portable SSD (1TB)</p>
+                            <p class="price">$259.99</p>
+                            <ul class="specs">
+                                <li><b>Capacity:</b> 1TB</li>
+                                <li>Best Performance</li>
+                                <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                <li><b>Write:</b> Up to 2,000 MB/s</li>
+                                <li>USB 3.2 Gen 2x2</li>
+                                <li>Dynamic Thermal Guard</li>
+                                <li>Drop resistance up to 3 metres</li>
+                            </ul>
+                        </div>
+                        <div class="option">
+                            <p class="slide-name">Samsung T7 Shield Portable SSD (2TB)</p>
+                            <p class="price">$479.99</p>
+                            <ul class="specs">
+                                <li><b>Capacity:</b> 2TB</li>
+                                <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                <li>USB 3.2 Gen 2</li>
+                                <li>IP65 protection</li>
+                                <li>AES 256-bit hardware encryption</li>
+                            </ul>
+                        </div>
+                        <div class="option">
+                            <p class="slide-name">Samsung T9 Portable SSD (2TB)</p>
+                            <p class="price">$449.99</p>
+                            <ul class="specs">
+                                <li><b>Capacity:</b> 2TB</li>
+                                <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                <li><b>Write:</b> Up to 2,000 MB/s</li>
+                                <li>USB 3.2 Gen 2x2</li>
+                                <li>Dynamic Thermal Guard</li>
+                                <li>Suitable for large video files and professional work</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                 </div>
             </div>
+
+        </div>
 
         </div>
     </main>
 
-    <section class="shop" id="product">
-        <h2 class="shop-title">Product</h2>
+    <div id="product">
+        <section class="shop" id="asus">
+            <h2 class="shop-title">Laptop - ASUS</h2>
 
-        <div class="product-list">
+            <div class="product-list">
 
-            <div class="product-card" id="laptop">
-                <img class="product-img" src="assets/products/laptop.jpg" alt="15.6-inch Gaming Laptop">
-                <div class="product-info">
-                    <p class="category">Laptop</p>
-                    <h3 class="product-name">15.6-inch Gaming Laptop</h3>
-                    <p class="price">$999.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/laptops/asus-gaming-1.jpg" alt="ASUS ROG Strix G16 G614PM" loading="lazy">
+                            <img src="assets/laptops/asus-gaming-2.jpg" alt="ASUS ROG Strix G16 G614PR" loading="lazy">
+                            <img src="assets/laptops/asus-gaming-3.jpg" alt="ASUS ROG Strix G18" loading="lazy">
+                            <img src="assets/laptops/asus-gaming-4.jpg" alt="ASUS ROG Zephyrus G16" loading="lazy">
+                            <img src="assets/laptops/asus-gaming-5.jpg" alt="ASUS ROG Strix G16 G614PP" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Gaming Laptop</p>
+                        <h3 class="product-name">ASUS ROG Gaming</h3>
+                        <p class="rating">★★★★☆ <span>(4.6)</span></p>
+                        <p class="slide-name">ASUS ROG Strix G16 G614PM</p>
+                        <details class="specs">
+                            <summary>All 5 models</summary>
+                            <ul>
+                                <li>ASUS ROG Strix G16 G614PM</li>
+                                <li>ASUS ROG Strix G16 G614PR</li>
+                                <li>ASUS ROG Strix G18</li>
+                                <li>ASUS ROG Zephyrus G16</li>
+                                <li>ASUS ROG Strix G16 G614PP</li>
+                            </ul>
+                        </details>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card" id="phone">
-                <img class="product-img" src="assets/products/phone.jpg" alt="5G Smartphone 128GB">
-                <div class="product-info">
-                    <p class="category">Phone</p>
-                    <h3 class="product-name">5G Smartphone 128GB</h3>
-                    <p class="price">$599.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/laptops/tuf-gaming-1.jpg" alt="ASUS TUF Gaming A15" loading="lazy">
+                            <img src="assets/laptops/tuf-gaming-2.jpg" alt="ASUS TUF Gaming A16" loading="lazy">
+                            <img src="assets/laptops/tuf-gaming-3.jpg" alt="ASUS TUF Gaming F16 FX607VJR" loading="lazy">
+                            <img src="assets/laptops/tuf-gaming-4.jpg" alt="ASUS TUF Gaming F16 FX607VU" loading="lazy">
+                            <img src="assets/laptops/tuf-gaming-5.jpg" alt="ASUS TUF Gaming 16 FX610JM" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Gaming Laptop</p>
+                        <h3 class="product-name">ASUS TUF Gaming</h3>
+                        <p class="rating">★★★★☆ <span>(4.4)</span></p>
+                        <p class="slide-name">ASUS TUF Gaming A15</p>
+                        <details class="specs">
+                            <summary>All 5 models</summary>
+                            <ul>
+                                <li>ASUS TUF Gaming A15</li>
+                                <li>ASUS TUF Gaming A16</li>
+                                <li>ASUS TUF Gaming F16 FX607VJR</li>
+                                <li>ASUS TUF Gaming F16 FX607VU</li>
+                                <li>ASUS TUF Gaming 16 FX610JM</li>
+                            </ul>
+                        </details>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card" id="controller">
-                <img class="product-img" src="assets/products/controller.jpg" alt="Wireless Game Controller">
-                <div class="product-info">
-                    <p class="category">Gaming</p>
-                    <h3 class="product-name">Wireless Game Controller</h3>
-                    <p class="price">$45.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/laptops/asus-laptop1-1.jpg" alt="ASUS Vivobook 14 E1404FA" loading="lazy">
+                            <img src="assets/laptops/asus-laptop1-2.jpg" alt="ASUS Vivobook 15" loading="lazy">
+                            <img src="assets/laptops/asus-laptop1-3.jpg" alt="ASUS Vivobook Go 15" loading="lazy">
+                            <img src="assets/laptops/asus-laptop1-4.jpg" alt="ASUS Vivobook S16" loading="lazy">
+                            <img src="assets/laptops/asus-laptop1-5.jpg" alt="ASUS Vivobook 14 X1404MA" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Everyday Laptop</p>
+                        <h3 class="product-name">ASUS Vivobook</h3>
+                        <p class="rating">★★★★☆ <span>(4.6)</span></p>
+                        <p class="slide-name">ASUS Vivobook 14 E1404FA</p>
+                        <details class="specs">
+                            <summary>All 5 models</summary>
+                            <ul>
+                                <li>ASUS Vivobook 14 E1404FA</li>
+                                <li>ASUS Vivobook 15</li>
+                                <li>ASUS Vivobook Go 15</li>
+                                <li>ASUS Vivobook S16</li>
+                                <li>ASUS Vivobook 14 X1404MA</li>
+                            </ul>
+                        </details>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card" id="speaker">
-                <img class="product-img" src="assets/products/speaker.jpg" alt="Portable Bluetooth Speaker">
-                <div class="product-info">
-                    <p class="category">Audio</p>
-                    <h3 class="product-name">Portable Bluetooth Speaker</h3>
-                    <p class="price">$39.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/laptops/asus-zenbook-1.jpg" alt="ASUS Zenbook 14 OLED" loading="lazy">
+                            <img src="assets/laptops/asus-zenbook-2.jpg" alt="ASUS Zenbook 14 UM3406GA" loading="lazy">
+                            <img src="assets/laptops/asus-zenbook-3.jpg" alt="ASUS Zenbook 14 UX3405CA" loading="lazy">
+                            <img src="assets/laptops/asus-zenbook-4.jpg" alt="ASUS Zenbook S14" loading="lazy">
+                            <img src="assets/laptops/asus-zenbook-5.jpg" alt="ASUS Zenbook S16" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Slim Laptop</p>
+                        <h3 class="product-name">ASUS Zenbook</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
+                        <p class="slide-name">ASUS Zenbook 14 OLED</p>
+                        <details class="specs">
+                            <summary>All 5 models</summary>
+                            <ul>
+                                <li>ASUS Zenbook 14 OLED</li>
+                                <li>ASUS Zenbook 14 UM3406GA</li>
+                                <li>ASUS Zenbook 14 UX3405CA</li>
+                                <li>ASUS Zenbook S14</li>
+                                <li>ASUS Zenbook S16</li>
+                            </ul>
+                        </details>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
-        </div>
-    </section>
+            </div>
+        </section>
+
+        <section class="shop" id="msi">
+            <h2 class="shop-title">Laptop - MSI</h2>
+
+            <div class="product-list">
+
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/laptops/msi-gaming-1.jpg" alt="MSI Crosshair 16 E14WEK" loading="lazy">
+                            <img src="assets/laptops/msi-gaming-2.jpg" alt="MSI Crosshair 16 E14WFK" loading="lazy">
+                            <img src="assets/laptops/msi-gaming-3.jpg" alt="MSI Crosshair A16" loading="lazy">
+                            <img src="assets/laptops/msi-gaming-4.jpg" alt="MSI Cyborg 15" loading="lazy">
+                            <img src="assets/laptops/msi-gaming-5.jpg" alt="MSI Raider 16 HX" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Gaming Laptop</p>
+                        <h3 class="product-name">MSI Gaming</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
+                        <p class="slide-name">MSI Crosshair 16 E14WEK</p>
+                        <details class="specs">
+                            <summary>All 5 models</summary>
+                            <ul>
+                                <li>MSI Crosshair 16 E14WEK</li>
+                                <li>MSI Crosshair 16 E14WFK</li>
+                                <li>MSI Crosshair A16</li>
+                                <li>MSI Cyborg 15</li>
+                                <li>MSI Raider 16 HX</li>
+                            </ul>
+                        </details>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/laptops/msi-office-1.jpg" alt="MSI Modern 14 F13MG" loading="lazy">
+                            <img src="assets/laptops/msi-office-2.jpg" alt="MSI Modern 14 H13M" loading="lazy">
+                            <img src="assets/laptops/msi-office-3.jpg" alt="MSI Modern 15 F13MG" loading="lazy">
+                            <img src="assets/laptops/msi-office-4.jpg" alt="MSI Prestige 14" loading="lazy">
+                            <img src="assets/laptops/msi-office-5.jpg" alt="MSI Modern H1M" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Office Laptop</p>
+                        <h3 class="product-name">MSI Office</h3>
+                        <p class="rating">★★★★☆ <span>(4.2)</span></p>
+                        <p class="slide-name">MSI Modern 14 F13MG</p>
+                        <details class="specs">
+                            <summary>All 5 models</summary>
+                            <ul>
+                                <li>MSI Modern 14 F13MG</li>
+                                <li>MSI Modern 14 H13M</li>
+                                <li>MSI Modern 15 F13MG</li>
+                                <li>MSI Prestige 14</li>
+                                <li>MSI Modern H1M</li>
+                            </ul>
+                        </details>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
 
     <div id="pc">
         <section class="shop" id="under-3k">
@@ -202,10 +544,25 @@
             <div class="product-list">
 
                 <div class="product-card" id="pc-1349">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-1349.webp" alt="RTX 3050 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-08.webp" alt="RTX 3050 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-09.webp" alt="RTX 3050 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-10.webp" alt="RTX 3050 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-11.webp" alt="RTX 3050 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-12.webp" alt="RTX 3050 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-13.webp" alt="RTX 3050 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-14.webp" alt="RTX 3050 Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-15.webp" alt="RTX 3050 Gaming PC photo 8" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 8</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 3050 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.4)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 5 5500</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 3050</li>
@@ -215,24 +572,39 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B550M AM4 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Air Cooler</li>
-                            <li><b>Power:</b> 650W</li>
-                            <li><b>Case:</b> Thermaltake 270 View</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B550M AM4 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Air Cooler</li>
+                                <li><b>Power:</b> 650W</li>
+                                <li><b>Case:</b> Thermaltake 270 View</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$1,349.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-1799">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-1799.webp" alt="RTX 5050 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-09.webp" alt="RTX 5050 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-10.webp" alt="RTX 5050 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-11.webp" alt="RTX 5050 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-12.webp" alt="RTX 5050 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-13.webp" alt="RTX 5050 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-14.webp" alt="RTX 5050 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-15.webp" alt="RTX 5050 Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-08.webp" alt="RTX 5050 Gaming PC photo 8" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 8</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5050 Gaming PC</h3>
+                        <p class="rating">★★★★★ <span>(4.9)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 5 5500</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5050 8GB</li>
@@ -242,24 +614,41 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B550M AM4 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Air Cooler</li>
-                            <li><b>Power:</b> 650W</li>
-                            <li><b>Case:</b> Lian Li V100R Mini</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B550M AM4 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Air Cooler</li>
+                                <li><b>Power:</b> 650W</li>
+                                <li><b>Case:</b> Lian Li V100R Mini</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$1,799.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-1999">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-1999.webp" alt="RTX 5060 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-16.webp" alt="RTX 5060 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-17.webp" alt="RTX 5060 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-18.webp" alt="RTX 5060 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-19.webp" alt="RTX 5060 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-20.webp" alt="RTX 5060 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-21.webp" alt="RTX 5060 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-22.webp" alt="RTX 5060 Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-23.webp" alt="RTX 5060 Gaming PC photo 8" loading="lazy">
+                            <img src="assets/pc-build/photo-24.webp" alt="RTX 5060 Gaming PC photo 9" loading="lazy">
+                            <img src="assets/pc-build/photo-25.webp" alt="RTX 5060 Gaming PC photo 10" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 10</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5060 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.6)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 5700</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5060 8GB</li>
@@ -269,24 +658,39 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B550 AM4 - Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> RGB Air Cooler</li>
-                            <li><b>Power:</b> 650W Bronze</li>
-                            <li><b>Case:</b> Lian Li V100R Mini</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B550 AM4 - Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> RGB Air Cooler</li>
+                                <li><b>Power:</b> 650W Bronze</li>
+                                <li><b>Case:</b> Lian Li V100R Mini</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$1,999.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-2199">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-2199.webp" alt="RTX 5060 Ti Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-15.webp" alt="RTX 5060 Ti Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-08.webp" alt="RTX 5060 Ti Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-09.webp" alt="RTX 5060 Ti Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-10.webp" alt="RTX 5060 Ti Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-11.webp" alt="RTX 5060 Ti Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-12.webp" alt="RTX 5060 Ti Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-13.webp" alt="RTX 5060 Ti Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-14.webp" alt="RTX 5060 Ti Gaming PC photo 8" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 8</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5060 Ti Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.5)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD RYZEN 7 5700</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5060 Ti 8GB</li>
@@ -296,24 +700,39 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B550 AM4 - Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> RGB Air Cooler</li>
-                            <li><b>Power:</b> 650W Bronze</li>
-                            <li><b>Case:</b> Thermaltake 270 View</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B550 AM4 - Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> RGB Air Cooler</li>
+                                <li><b>Power:</b> 650W Bronze</li>
+                                <li><b>Case:</b> Thermaltake 270 View</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$2,199.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-2549">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-2549.webp" alt="RTX 5060 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-10.webp" alt="RTX 5060 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-11.webp" alt="RTX 5060 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-12.webp" alt="RTX 5060 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-13.webp" alt="RTX 5060 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-14.webp" alt="RTX 5060 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-15.webp" alt="RTX 5060 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-08.webp" alt="RTX 5060 Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-09.webp" alt="RTX 5060 Gaming PC photo 8" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 8</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5060 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 5 7600X</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5060 8GB</li>
@@ -323,24 +742,39 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Air Cooler</li>
-                            <li><b>Power:</b> 650W</li>
-                            <li><b>Case:</b> Thermaltake 270 View</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Air Cooler</li>
+                                <li><b>Power:</b> 650W</li>
+                                <li><b>Case:</b> Thermaltake 270 View</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$2,549.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-2849">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-2849.webp" alt="RTX 5060 Ti Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-14.webp" alt="RTX 5060 Ti Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-15.webp" alt="RTX 5060 Ti Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-08.webp" alt="RTX 5060 Ti Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-09.webp" alt="RTX 5060 Ti Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-10.webp" alt="RTX 5060 Ti Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-11.webp" alt="RTX 5060 Ti Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-12.webp" alt="RTX 5060 Ti Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-13.webp" alt="RTX 5060 Ti Gaming PC photo 8" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 8</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5060 Ti Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.4)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 9700X</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5060 Ti 8GB</li>
@@ -350,16 +784,16 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Air Cooler</li>
-                            <li><b>Power:</b> 650W</li>
-                            <li><b>Case:</b> Thermaltake 270 View</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Air Cooler</li>
+                                <li><b>Power:</b> 650W</li>
+                                <li><b>Case:</b> Thermaltake 270 View</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$2,849.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
@@ -372,10 +806,26 @@
             <div class="product-list">
 
                 <div class="product-card" id="pc-3099">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-3099.webp" alt="RX 9060 XT Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-26.webp" alt="RX 9060 XT Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-27.webp" alt="RX 9060 XT Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-28.webp" alt="RX 9060 XT Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-29.webp" alt="RX 9060 XT Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-30.webp" alt="RX 9060 XT Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-31.webp" alt="RX 9060 XT Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-32.webp" alt="RX 9060 XT Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-33.webp" alt="RX 9060 XT Gaming PC photo 8" loading="lazy">
+                            <img src="assets/pc-build/photo-34.webp" alt="RX 9060 XT Gaming PC photo 9" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 9</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RX 9060 XT Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 5 9600X</li>
                             <li><b>GPU:</b> AMD Radeon RX 9060 XT White 16GB</li>
@@ -385,24 +835,40 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Thermalright Assassin X 120R Digital ARGB White CPU Cooler White</li>
-                            <li><b>Power:</b> 650W</li>
-                            <li><b>Case:</b> Thermaltake 270 View White</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Thermalright Assassin X 120R Digital ARGB White CPU Cooler White</li>
+                                <li><b>Power:</b> 650W</li>
+                                <li><b>Case:</b> Thermaltake 270 View White</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$3,099.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-3199">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-3199.webp" alt="RX 9070 GRE Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-25.webp" alt="RX 9070 GRE Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-16.webp" alt="RX 9070 GRE Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-17.webp" alt="RX 9070 GRE Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-19.webp" alt="RX 9070 GRE Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-20.webp" alt="RX 9070 GRE Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-21.webp" alt="RX 9070 GRE Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-22.webp" alt="RX 9070 GRE Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-23.webp" alt="RX 9070 GRE Gaming PC photo 8" loading="lazy">
+                            <img src="assets/pc-build/photo-24.webp" alt="RX 9070 GRE Gaming PC photo 9" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 9</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RX 9070 GRE Gaming PC</h3>
+                        <p class="rating">★★★★★ <span>(4.9)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
                             <li><b>GPU:</b> AMD Radeon RX 9070 GRE 12GB</li>
@@ -412,24 +878,40 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Dual-Tower Air Cooler</li>
-                            <li><b>Power:</b> 850W</li>
-                            <li><b>Case:</b> Lian Li</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Dual-Tower Air Cooler</li>
+                                <li><b>Power:</b> 850W</li>
+                                <li><b>Case:</b> Lian Li</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$3,199.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-3299">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-3299.webp" alt="RX 9060 XT Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-33.webp" alt="RX 9060 XT Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-34.webp" alt="RX 9060 XT Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-26.webp" alt="RX 9060 XT Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-27.webp" alt="RX 9060 XT Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-28.webp" alt="RX 9060 XT Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-29.webp" alt="RX 9060 XT Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-30.webp" alt="RX 9060 XT Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-31.webp" alt="RX 9060 XT Gaming PC photo 8" loading="lazy">
+                            <img src="assets/pc-build/photo-32.webp" alt="RX 9060 XT Gaming PC photo 9" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 9</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RX 9060 XT Gaming PC</h3>
+                        <p class="rating">★★★★★ <span>(4.8)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 9700X</li>
                             <li><b>GPU:</b> AMD Radeon 9060 XT 16GB</li>
@@ -439,24 +921,39 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Thermalright Assassin X 120R Digital ARGB White CPU Cooler</li>
-                            <li><b>Power:</b> 650W</li>
-                            <li><b>Case:</b> Thermaltake 270 View White</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Thermalright Assassin X 120R Digital ARGB White CPU Cooler</li>
+                                <li><b>Power:</b> 650W</li>
+                                <li><b>Case:</b> Thermaltake 270 View White</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$3,299.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-3499">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-3499.webp" alt="RTX 5070 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-12.webp" alt="RTX 5070 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-13.webp" alt="RTX 5070 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-14.webp" alt="RTX 5070 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-15.webp" alt="RTX 5070 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-08.webp" alt="RTX 5070 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-09.webp" alt="RTX 5070 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-10.webp" alt="RTX 5070 Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-11.webp" alt="RTX 5070 Gaming PC photo 8" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 8</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5070 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.3)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 9700X</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5070 12GB</li>
@@ -466,24 +963,43 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> Air Cooler</li>
-                            <li><b>Power:</b> 750W</li>
-                            <li><b>Case:</b> Thermaltake 270 View</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840M AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> Air Cooler</li>
+                                <li><b>Power:</b> 750W</li>
+                                <li><b>Case:</b> Thermaltake 270 View</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$3,499.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-3899">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-3899.webp" alt="RX 9070 XT Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-35.webp" alt="RX 9070 XT Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-36.webp" alt="RX 9070 XT Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-37.webp" alt="RX 9070 XT Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-38.webp" alt="RX 9070 XT Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-39.webp" alt="RX 9070 XT Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-40.webp" alt="RX 9070 XT Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-41.webp" alt="RX 9070 XT Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-42.webp" alt="RX 9070 XT Gaming PC photo 8" loading="lazy">
+                            <img src="assets/pc-build/photo-43.webp" alt="RX 9070 XT Gaming PC photo 9" loading="lazy">
+                            <img src="assets/pc-build/photo-44.webp" alt="RX 9070 XT Gaming PC photo 10" loading="lazy">
+                            <img src="assets/pc-build/photo-45.webp" alt="RX 9070 XT Gaming PC photo 11" loading="lazy">
+                            <img src="assets/pc-build/photo-46.webp" alt="RX 9070 XT Gaming PC photo 12" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 12</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RX 9070 XT Gaming PC</h3>
+                        <p class="rating">★★★★★ <span>(4.9)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 9850X3D</li>
                             <li><b>GPU:</b> AMD Radeon RX 9070 XT 16GB</li>
@@ -493,16 +1009,16 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B850 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 360MM AIO</li>
-                            <li><b>Power:</b> 850W</li>
-                            <li><b>Case:</b> Asus A31 RGB Case</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B850 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 360MM AIO</li>
+                                <li><b>Power:</b> 850W</li>
+                                <li><b>Case:</b> Asus A31 RGB Case</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$3,899.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
@@ -515,10 +1031,23 @@
             <div class="product-list">
 
                 <div class="product-card" id="pc-5299">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-5299.webp" alt="RTX 5070 Ti Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-47.webp" alt="RTX 5070 Ti Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-48.webp" alt="RTX 5070 Ti Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-49.webp" alt="RTX 5070 Ti Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-50.webp" alt="RTX 5070 Ti Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-51.webp" alt="RTX 5070 Ti Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-52.webp" alt="RTX 5070 Ti Gaming PC photo 6" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 6</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5070 Ti Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.5)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5070 Ti</li>
@@ -528,24 +1057,39 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 240MM AIO BLACK</li>
-                            <li><b>Power:</b> 850W 80 Plus Gold</li>
-                            <li><b>Case:</b> NZXT H5 FLOW BLACK</li>
-                            <li><b>OS:</b> Windows 11 Pro</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 240MM AIO BLACK</li>
+                                <li><b>Power:</b> 850W 80 Plus Gold</li>
+                                <li><b>Case:</b> NZXT H5 FLOW BLACK</li>
+                                <li><b>OS:</b> Windows 11 Pro</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$5,299.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-5699">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-5699.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-53.webp" alt="RTX 5080 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-54.webp" alt="RTX 5080 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-55.webp" alt="RTX 5080 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-56.webp" alt="RTX 5080 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-57.webp" alt="RTX 5080 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-58.webp" alt="RTX 5080 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-59.webp" alt="RTX 5080 Gaming PC photo 7" loading="lazy">
+                            <img src="assets/pc-build/photo-60.webp" alt="RTX 5080 Gaming PC photo 8" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 8</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.5)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 9850X3D</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
@@ -555,24 +1099,37 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B850 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 360MM AIO</li>
-                            <li><b>Power:</b> 850W</li>
-                            <li><b>Case:</b> Jonsbo TK-3 Curved Glass</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B850 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 360MM AIO</li>
+                                <li><b>Power:</b> 850W</li>
+                                <li><b>Case:</b> Jonsbo TK-3 Curved Glass</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$5,699.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-5799">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-5799.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-51.webp" alt="RTX 5080 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-52.webp" alt="RTX 5080 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-47.webp" alt="RTX 5080 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-48.webp" alt="RTX 5080 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-49.webp" alt="RTX 5080 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-50.webp" alt="RTX 5080 Gaming PC photo 6" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 6</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <p class="rating">★★★★★ <span>(4.8)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 9800X3D</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
@@ -582,16 +1139,16 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 240MM AIO</li>
-                            <li><b>Power:</b> 850W</li>
-                            <li><b>Case:</b> NZXT H5 RGB</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 240MM AIO</li>
+                                <li><b>Power:</b> 850W</li>
+                                <li><b>Case:</b> NZXT H5 RGB</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$5,799.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
@@ -604,10 +1161,24 @@
             <div class="product-list">
 
                 <div class="product-card" id="pc-6099">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-6099.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-06.webp" alt="RTX 5080 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-07.webp" alt="RTX 5080 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-01.webp" alt="RTX 5080 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-02.webp" alt="RTX 5080 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-03.webp" alt="RTX 5080 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-04.webp" alt="RTX 5080 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-05.webp" alt="RTX 5080 Gaming PC photo 7" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 7</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> Intel Core Ultra 9 285K</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
@@ -617,24 +1188,38 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> Z890 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 360MM AIO BLACK</li>
-                            <li><b>Power:</b> 850W</li>
-                            <li><b>Case:</b> NZXT H6</li>
-                            <li><b>OS:</b> Windows 11 Pro</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> Z890 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 360MM AIO BLACK</li>
+                                <li><b>Power:</b> 850W</li>
+                                <li><b>Case:</b> NZXT H6</li>
+                                <li><b>OS:</b> Windows 11 Pro</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$6,099.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-6599">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-6599.webp" alt="RTX 5080 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-07.webp" alt="RTX 5080 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-01.webp" alt="RTX 5080 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-02.webp" alt="RTX 5080 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-03.webp" alt="RTX 5080 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-04.webp" alt="RTX 5080 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-05.webp" alt="RTX 5080 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-06.webp" alt="RTX 5080 Gaming PC photo 7" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 7</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5080 Gaming PC</h3>
+                        <p class="rating">★★★★★ <span>(4.8)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 9800X3D</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5080 16GB</li>
@@ -644,15 +1229,15 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 360MM AIO</li>
-                            <li><b>Power:</b> 850W</li>
-                            <li><b>Case:</b> NZXT H6 Flow RGB Case</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 360MM AIO</li>
+                                <li><b>Power:</b> 850W</li>
+                                <li><b>Case:</b> NZXT H6 Flow RGB Case</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
                             </ul>
                         </details>
                         <p class="price">$6,599.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
@@ -665,10 +1250,24 @@
             <div class="product-list">
 
                 <div class="product-card" id="pc-9499">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-9499.webp" alt="RTX 5090 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-01.webp" alt="RTX 5090 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-02.webp" alt="RTX 5090 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-03.webp" alt="RTX 5090 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-04.webp" alt="RTX 5090 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-05.webp" alt="RTX 5090 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-06.webp" alt="RTX 5090 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-07.webp" alt="RTX 5090 Gaming PC photo 7" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 7</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.3)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
@@ -678,16 +1277,16 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> X870 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 240MM AIO</li>
-                            <li><b>Power:</b> 1000W</li>
-                            <li><b>Case:</b> NZXT H5 Flow 2024</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> X870 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 240MM AIO</li>
+                                <li><b>Power:</b> 1000W</li>
+                                <li><b>Case:</b> NZXT H5 Flow 2024</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$9,499.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
@@ -696,6 +1295,7 @@
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.6)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
@@ -705,24 +1305,38 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 360 MM AIO</li>
-                            <li><b>Power:</b> 1000W</li>
-                            <li><b>Case:</b> NZXT H6 Flow</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> B840 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 360 MM AIO</li>
+                                <li><b>Power:</b> 1000W</li>
+                                <li><b>Case:</b> NZXT H6 Flow</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$9,599.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-9699">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-9699.webp" alt="RTX 5090 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-02.webp" alt="RTX 5090 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-03.webp" alt="RTX 5090 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-04.webp" alt="RTX 5090 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-05.webp" alt="RTX 5090 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-06.webp" alt="RTX 5090 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-07.webp" alt="RTX 5090 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-01.webp" alt="RTX 5090 Gaming PC photo 7" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 7</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <p class="rating">★★★★☆ <span>(4.4)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> AMD Ryzen 7 7800X3D</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
@@ -732,24 +1346,38 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> X870 AM5 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 240MM AIO</li>
-                            <li><b>Power:</b> 1000W</li>
-                            <li><b>Case:</b> NZXT H5 RGB</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
-                            <li><b>Warranty:</b> 3 years</li>
+                                <li><b>Motherboard:</b> X870 AM5 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 240MM AIO</li>
+                                <li><b>Power:</b> 1000W</li>
+                                <li><b>Case:</b> NZXT H5 RGB</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Warranty:</b> 3 years</li>
                             </ul>
                         </details>
                         <p class="price">$9,699.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
                 <div class="product-card" id="pc-9799">
-                    <img class="product-img pc-img" src="assets/pc-build/pc-9799.webp" alt="RTX 5090 Gaming PC" loading="lazy">
+                    <div class="slider pc-slider">
+                        <div class="slides">
+                            <img class="show" src="assets/pc-build/photo-03.webp" alt="RTX 5090 Gaming PC photo 1" loading="lazy">
+                            <img src="assets/pc-build/photo-04.webp" alt="RTX 5090 Gaming PC photo 2" loading="lazy">
+                            <img src="assets/pc-build/photo-05.webp" alt="RTX 5090 Gaming PC photo 3" loading="lazy">
+                            <img src="assets/pc-build/photo-06.webp" alt="RTX 5090 Gaming PC photo 4" loading="lazy">
+                            <img src="assets/pc-build/photo-07.webp" alt="RTX 5090 Gaming PC photo 5" loading="lazy">
+                            <img src="assets/pc-build/photo-01.webp" alt="RTX 5090 Gaming PC photo 6" loading="lazy">
+                            <img src="assets/pc-build/photo-02.webp" alt="RTX 5090 Gaming PC photo 7" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 7</span>
+                    </div>
                     <div class="product-info">
                         <p class="category">PC Build</p>
                         <h3 class="product-name">RTX 5090 Gaming PC</h3>
+                        <p class="rating">★★★★★ <span>(4.9)</span></p>
                         <ul class="specs">
                             <li><b>CPU:</b> Intel Core Ultra 9 285K</li>
                             <li><b>GPU:</b> NVIDIA GeForce RTX 5090 32GB</li>
@@ -759,15 +1387,15 @@
                         <details class="specs">
                             <summary>More details</summary>
                             <ul>
-                            <li><b>Motherboard:</b> Z890 Wifi + Bluetooth</li>
-                            <li><b>Cooler:</b> 360MM AIO</li>
-                            <li><b>Power:</b> 1000W</li>
-                            <li><b>Case:</b> NZXT H6 Flow RGB Case</li>
-                            <li><b>OS:</b> Windows 11 PRO</li>
+                                <li><b>Motherboard:</b> Z890 Wifi + Bluetooth</li>
+                                <li><b>Cooler:</b> 360MM AIO</li>
+                                <li><b>Power:</b> 1000W</li>
+                                <li><b>Case:</b> NZXT H6 Flow RGB Case</li>
+                                <li><b>OS:</b> Windows 11 PRO</li>
                             </ul>
                         </details>
                         <p class="price">$9,799.00</p>
-                        <button class="cart-btn" type="button">Add to Cart</button>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
                     </div>
                 </div>
 
@@ -775,151 +1403,818 @@
         </section>
 
 
-    <section class="shop" id="accessories">
-        <h2 class="shop-title">Accessories</h2>
+        <div id="accessories">
+        <section class="shop" id="ssd">
+            <h2 class="shop-title">Accessories - External SSD</h2>
 
-        <div class="product-list">
+            <div class="product-list">
 
-            <div class="product-card" id="earbuds">
-                <img class="product-img" src="assets/products/earbuds.jpg" alt="Wireless Earbuds">
-                <div class="product-info">
-                    <p class="category">Audio</p>
-                    <h3 class="product-name">Wireless Earbuds</h3>
-                    <p class="price">$59.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/accessories/samsung-1.webp" alt="Samsung T7 Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/samsung-2.webp" alt="Samsung T7 Shield Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/samsung-3.webp" alt="Samsung T9 Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/samsung-4.webp" alt="Samsung T7 Shield Portable SSD (2TB)" loading="lazy">
+                            <img src="assets/accessories/samsung-5.webp" alt="Samsung T9 Portable SSD (2TB)" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">External SSD</p>
+                        <h3 class="product-name">Samsung Portable SSD</h3>
+                        <p class="rating">★★★★☆ <span>(4.5)</span></p>
+                        <div class="options">
+                            <div class="option show">
+                                <p class="slide-name">Samsung T7 Portable SSD (1TB)</p>
+                                <p class="price">$229.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>AES 256-bit hardware encryption</li>
+                                    <li>Drop resistance up to 2 metres</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Samsung T7 Shield Portable SSD (1TB)</p>
+                                <p class="price">$287.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li>Best for Durability</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>IP65 water and dust resistance</li>
+                                    <li>Drop resistance up to 3 metres</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Samsung T9 Portable SSD (1TB)</p>
+                                <p class="price">$259.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li>Best Performance</li>
+                                    <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Write:</b> Up to 2,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2x2</li>
+                                    <li>Dynamic Thermal Guard</li>
+                                    <li>Drop resistance up to 3 metres</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Samsung T7 Shield Portable SSD (2TB)</p>
+                                <p class="price">$479.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>IP65 protection</li>
+                                    <li>AES 256-bit hardware encryption</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Samsung T9 Portable SSD (2TB)</p>
+                                <p class="price">$449.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Write:</b> Up to 2,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2x2</li>
+                                    <li>Dynamic Thermal Guard</li>
+                                    <li>Suitable for large video files and professional work</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card" id="microphone">
-                <img class="product-img" src="assets/products/microphone.jpg" alt="USB Studio Microphone">
-                <div class="product-info">
-                    <p class="category">Audio</p>
-                    <h3 class="product-name">USB Studio Microphone</h3>
-                    <p class="price">$85.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/accessories/sandisk-1.webp" alt="SanDisk Extreme Portable SSD (500GB)" loading="lazy">
+                            <img src="assets/accessories/sandisk-2.webp" alt="SanDisk Extreme Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/sandisk-3.webp" alt="SanDisk Extreme Portable SSD (2TB)" loading="lazy">
+                            <img src="assets/accessories/sandisk-4.webp" alt="SanDisk Extreme Portable SSD V3 (1TB)" loading="lazy">
+                            <img src="assets/accessories/sandisk-5.webp" alt="SanDisk Extreme Portable SSD V3 (2TB)" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">External SSD</p>
+                        <h3 class="product-name">SanDisk Extreme Portable</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
+                        <div class="options">
+                            <div class="option show">
+                                <p class="slide-name">SanDisk Extreme Portable SSD (500GB)</p>
+                                <p class="price">$79.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 500GB</li>
+                                    <li><b>Read/Write:</b> Up to 1,050/1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>IP65 water and dust resistance</li>
+                                    <li>Drop protection up to 3 metres</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">SanDisk Extreme Portable SSD (1TB)</p>
+                                <p class="price">$99.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read/Write:</b> Up to 1,050/1,000 MB/s</li>
+                                    <li>USB-C and USB-A compatibility</li>
+                                    <li>IP65 protection</li>
+                                    <li>5-year limited warranty</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">SanDisk Extreme Portable SSD (2TB)</p>
+                                <p class="price">$159.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read/Write:</b> Up to 1,050/1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>IP65 protection</li>
+                                    <li>Suitable for large files and backups</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">SanDisk Extreme Portable SSD V3 (1TB)</p>
+                                <p class="price">$129.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,700 MB/s</li>
+                                    <li>USB-C connection</li>
+                                    <li>IP65 protection</li>
+                                    <li>256-bit AES encryption</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">SanDisk Extreme Portable SSD V3 (2TB)</p>
+                                <p class="price">$199.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,700 MB/s</li>
+                                    <li>USB-C connection</li>
+                                    <li>IP65 protection</li>
+                                    <li>5-year limited warranty</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card" id="webcam">
-                <img class="product-img" src="assets/products/webcam.jpg" alt="Full HD 1080p Webcam">
-                <div class="product-info">
-                    <p class="category">Camera</p>
-                    <h3 class="product-name">Full HD 1080p Webcam</h3>
-                    <p class="price">$65.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/accessories/crucial-1.webp" alt="Crucial X9 Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/crucial-2.webp" alt="Crucial X9 Pro Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/crucial-3.webp" alt="Crucial X10 Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/crucial-4.webp" alt="Crucial X10 Pro Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/crucial-5.webp" alt="Crucial X10 Portable SSD (2TB)" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">External SSD</p>
+                        <h3 class="product-name">Crucial Portable SSD</h3>
+                        <p class="rating">★★★★☆ <span>(4.4)</span></p>
+                        <div class="options">
+                            <div class="option show">
+                                <p class="slide-name">Crucial X9 Portable SSD (1TB)</p>
+                                <p class="price">$105.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read speed:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Connection:</b> USB-C 3.2 Gen 2</li>
+                                    <li><b>Suitable for:</b> Documents, photos and videos</li>
+                                    <li>Compact and portable</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Crucial X9 Pro Portable SSD (1TB)</p>
+                                <p class="price">$259.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read speed:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write speed:</b> Up to 1,050 MB/s</li>
+                                    <li>IP55 water and dust resistance</li>
+                                    <li>256-bit AES encryption</li>
+                                    <li>5-year limited warranty</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Crucial X10 Portable SSD (1TB)</p>
+                                <p class="price">$105.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read speed:</b> Up to 2,100 MB/s</li>
+                                    <li>USB 3.2 Gen 2x2</li>
+                                    <li>IP65 dust and water resistance</li>
+                                    <li>Drop resistant up to 3 metres</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Crucial X10 Pro Portable SSD (1TB)</p>
+                                <p class="price">$185.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read speed:</b> Up to 2,100 MB/s</li>
+                                    <li><b>Write speed:</b> Up to 2,000 MB/s</li>
+                                    <li>IP55 water and dust resistance</li>
+                                    <li>256-bit AES encryption</li>
+                                    <li>Suitable for professional video editing</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Crucial X10 Portable SSD (2TB)</p>
+                                <p class="price">$171.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read speed:</b> Up to 2,100 MB/s</li>
+                                    <li>USB-C connection</li>
+                                    <li>IP65 protection</li>
+                                    <li>Suitable for large files and backups</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
-            <div class="product-card" id="usb">
-                <img class="product-img" src="assets/products/usb.jpg" alt="USB Flash Drive">
-                <div class="product-info">
-                    <p class="category">Storage</p>
-                    <h3 class="product-name">USB Flash Drive</h3>
-                    <p class="price">$9.00</p>
-                    <button class="cart-btn" type="button">Add to Cart</button>
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/accessories/kingston-1.webp" alt="Kingston XS1000 Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/kingston-2.webp" alt="Kingston XS1000 Portable SSD (2TB)" loading="lazy">
+                            <img src="assets/accessories/kingston-3.webp" alt="Kingston XS2000 Portable SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/kingston-4.webp" alt="Kingston XS2000 Portable SSD (2TB)" loading="lazy">
+                            <img src="assets/accessories/kingston-5.webp" alt="Kingston Dual Portable SSD (1TB)" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">External SSD</p>
+                        <h3 class="product-name">Kingston Portable SSD</h3>
+                        <p class="rating">★★★★☆ <span>(4.3)</span></p>
+                        <div class="options">
+                            <div class="option show">
+                                <p class="slide-name">Kingston XS1000 Portable SSD (1TB)</p>
+                                <p class="price">$89.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li><b>Interface:</b> USB 3.2 Gen 2</li>
+                                    <li>USB-C and USB-A compatibility</li>
+                                    <li>5-year limited warranty</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Kingston XS1000 Portable SSD (2TB)</p>
+                                <p class="price">$319.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li><b>Interface:</b> USB 3.2 Gen 2</li>
+                                    <li>Compact and lightweight (28.7g)</li>
+                                    <li>Suitable for backups and large files</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Kingston XS2000 Portable SSD (1TB)</p>
+                                <p class="price">$173.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Write:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Interface:</b> USB 3.2 Gen 2x2</li>
+                                    <li>IP55 water and dust resistance</li>
+                                    <li>Includes protective rubber sleeve</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Kingston XS2000 Portable SSD (2TB)</p>
+                                <p class="price">$218.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Write:</b> Up to 2,000 MB/s</li>
+                                    <li><b>Interface:</b> USB 3.2 Gen 2x2</li>
+                                    <li>IP55 protection</li>
+                                    <li>Suitable for large videos and professional work</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">Kingston Dual Portable SSD (1TB)</p>
+                                <p class="price">$235.49</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 950 MB/s</li>
+                                    <li><b>Interface:</b> USB 3.2 Gen 2</li>
+                                    <li>Built-in USB-A and USB-C connectors</li>
+                                    <li>Metal casing, 13g weight</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
                 </div>
-            </div>
 
+                <div class="product-card">
+                    <div class="slider">
+                        <div class="slides">
+                            <img class="show" src="assets/accessories/wd-1.webp" alt="WD My Passport SSD (500GB)" loading="lazy">
+                            <img src="assets/accessories/wd-2.webp" alt="WD My Passport SSD (1TB)" loading="lazy">
+                            <img src="assets/accessories/wd-3.webp" alt="WD My Passport SSD (2TB)" loading="lazy">
+                            <img src="assets/accessories/wd-4.webp" alt="WD My Passport SSD (4TB)" loading="lazy">
+                            <img src="assets/accessories/wd-5.webp" alt="WD My Passport Portable HDD (2TB)" loading="lazy">
+                        </div>
+                        <button class="slide-btn prev" type="button" aria-label="Previous photo"><img src="assets/angle-small-left.png" alt=""></button>
+                        <button class="slide-btn next" type="button" aria-label="Next photo"><img src="assets/angle-small-right.png" alt=""></button>
+                        <span class="slide-count">1 / 5</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="category">External SSD</p>
+                        <h3 class="product-name">WD My Passport</h3>
+                        <p class="rating">★★★★☆ <span>(4.3)</span></p>
+                        <div class="options">
+                            <div class="option show">
+                                <p class="slide-name">WD My Passport SSD (500GB)</p>
+                                <p class="price">$79.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 500GB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>USB-C connection</li>
+                                    <li>256-bit AES hardware encryption</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">WD My Passport SSD (1TB)</p>
+                                <p class="price">$109.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 1TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>Password protection</li>
+                                    <li>Drop resistance up to 1.98 metres</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">WD My Passport SSD (2TB)</p>
+                                <p class="price">$169.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li>USB-C connection</li>
+                                    <li>256-bit AES encryption</li>
+                                    <li>5-year limited warranty</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">WD My Passport SSD (4TB)</p>
+                                <p class="price">$299.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 4TB</li>
+                                    <li><b>Read:</b> Up to 1,050 MB/s</li>
+                                    <li><b>Write:</b> Up to 1,000 MB/s</li>
+                                    <li>USB 3.2 Gen 2</li>
+                                    <li>Password protection</li>
+                                    <li>Suitable for large files and video backups</li>
+                                </ul>
+                            </div>
+                            <div class="option">
+                                <p class="slide-name">WD My Passport Portable HDD (2TB)</p>
+                                <p class="price">$79.99</p>
+                                <ul class="specs">
+                                    <li><b>Capacity:</b> 2TB</li>
+                                    <li><b>Type:</b> External HDD (not SSD)</li>
+                                    <li>USB 3.2 Gen 1</li>
+                                    <li>Password protection</li>
+                                    <li>256-bit AES hardware encryption</li>
+                                    <li>3-year limited warranty</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="shop" id="headphones">
+            <h2 class="shop-title">Accessories - Headphones</h2>
+
+            <div class="product-list">
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/headphone-1.webp" alt="Corsair VOID RGB ELITE Wireless" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Headphones</p>
+                        <h3 class="product-name">Corsair VOID RGB ELITE Wireless</h3>
+                        <p class="rating">★★★★☆ <span>(4.3)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/headphone-2.webp" alt="Logitech G522 LIGHTSPEED RGB" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Headphones</p>
+                        <h3 class="product-name">Logitech G522 LIGHTSPEED RGB</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/headphone-3.webp" alt="Logitech G733 LIGHTSPEED RGB" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Headphones</p>
+                        <h3 class="product-name">Logitech G733 LIGHTSPEED RGB</h3>
+                        <p class="rating">★★★★☆ <span>(4.6)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/headphone-4.webp" alt="Razer Kraken Kitty" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Headphones</p>
+                        <h3 class="product-name">Razer Kraken Kitty</h3>
+                        <p class="rating">★★★★★ <span>(4.8)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/headphone-5.webp" alt="Razer Kraken V4 RGB Wireless" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Headphones</p>
+                        <h3 class="product-name">Razer Kraken V4 RGB Wireless</h3>
+                        <p class="rating">★★★★☆ <span>(4.3)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="shop" id="cooling">
+            <h2 class="shop-title">Accessories - Laptop Cooling Pads</h2>
+
+            <div class="product-list">
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/cooling-1.webp" alt="Cooler Master NotePal U3 Plus" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Cooling Pad</p>
+                        <h3 class="product-name">Cooler Master NotePal U3 Plus</h3>
+                        <p class="rating">★★★★☆ <span>(4.7)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/cooling-2.webp" alt="IETS GT600 Gaming Laptop Cooling Pad" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Cooling Pad</p>
+                        <h3 class="product-name">IETS GT600 Gaming Laptop Cooling Pad</h3>
+                        <p class="rating">★★★★☆ <span>(4.5)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/cooling-3.webp" alt="Kootek Cooler Pad Chill Mat 5" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Cooling Pad</p>
+                        <h3 class="product-name">Kootek Cooler Pad Chill Mat 5</h3>
+                        <p class="rating">★★★★☆ <span>(4.5)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/cooling-4.webp" alt="Llano V10 Gaming Laptop Cooling Pad" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Cooling Pad</p>
+                        <h3 class="product-name">Llano V10 Gaming Laptop Cooling Pad</h3>
+                        <p class="rating">★★★★☆ <span>(4.2)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img fit-img" src="assets/accessories/cooling-5.webp" alt="Razer Laptop Cooling Pad" loading="lazy">
+                    <div class="product-info">
+                        <p class="category">Cooling Pad</p>
+                        <h3 class="product-name">Razer Laptop Cooling Pad</h3>
+                        <p class="rating">★★★★☆ <span>(4.4)</span></p>
+                        <a class="cart-btn ask-btn" href="https://t.me/fexzon_tech" target="_blank">Buy Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
         </div>
-    </section>
 
-    <a class="to-top hidden" id="to-top" href="#top" aria-label="Back to top">↑</a>
+        <a class="to-top hidden" id="to-top" href="#top" aria-label="Back to top">↑</a>
 
-    <!--Search Funtion-->
-    <script>
-        const searchForm = document.querySelector(".search-box");
-        const searchInput = document.querySelector(".search");
-        const cards = document.querySelectorAll(".product-card");
-        const sections = document.querySelectorAll("main.shop, section.shop");
-        const noResult = document.getElementById("no-result");
+        <dialog class="viewer" id="viewer" aria-labelledby="viewer-name">
+            <button class="viewer-close" id="viewer-close" type="button" aria-label="Close"><img src="assets/cross-small.png" alt=""></button>
+            <div class="viewer-photo" id="viewer-photo"></div>
+            <div class="viewer-info">
+                <p class="category" id="viewer-category"></p>
+                <h2 id="viewer-name"></h2>
+                <p class="rating" id="viewer-rating"></p>
+                <p class="slide-name" id="viewer-model"></p>
+                <p class="price" id="viewer-price"></p>
+                <ul class="viewer-specs" id="viewer-specs"></ul>
+                <div id="viewer-options"></div>
+                <div id="viewer-button"></div>
+            </div>
+        </dialog>
 
-        function searchProducts() {
-            const text = searchInput.value.toLowerCase().trim();
-            let found = 0;
+        <!--Search Funtion-->
+        <script>
+            const searchForm = document.querySelector(".search-box");
+            const searchInput = document.querySelector(".search");
+            const cards = document.querySelectorAll(".product-card");
+            const sections = document.querySelectorAll("main.shop, section.shop");
+            const noResult = document.getElementById("no-result");
 
-            cards.forEach(function (card) {
-                const cardText = card.textContent.toLowerCase();
+            function searchProducts() {
+                const text = searchInput.value.toLowerCase().trim();
+                let found = 0;
 
-                if (cardText.includes(text)) {
-                    card.classList.remove("hidden");
-                    found++;
+                cards.forEach(function (card) {
+                    const cardText = card.textContent.toLowerCase();
+
+                    if (text !== "" && card.closest("#home")) {
+                        card.classList.add("hidden");
+                    } else if (cardText.includes(text)) {
+                        card.classList.remove("hidden");
+                        found++;
+                    } else {
+                        card.classList.add("hidden");
+                    }
+                });
+
+                sections.forEach(function (section) {
+                    if (text === "" || section.querySelector(".product-card:not(.hidden)")) {
+                        section.classList.remove("hidden");
+                    } else {
+                        section.classList.add("hidden");
+                    }
+                });
+
+                if (found === 0) {
+                    noResult.classList.remove("hidden");
                 } else {
-                    card.classList.add("hidden");
+                    noResult.classList.add("hidden");
                 }
-            });
-
-            sections.forEach(function (section) {
-                if (section.querySelector(".product-card:not(.hidden)")) {
-                    section.classList.remove("hidden");
-                } else {
-                    section.classList.add("hidden");
-                }
-            });
-
-            if (found === 0) {
-                noResult.classList.remove("hidden");
-            } else {
-                noResult.classList.add("hidden");
             }
-        }
 
-        searchForm.addEventListener("submit", function (event) {
-            event.preventDefault();
-            searchProducts();
-            window.scrollTo(0, 0);
-        });
-
-        searchInput.addEventListener("input", function () {
-            searchProducts();
-            window.scrollTo(0, 0);
-        });
-
-        const menuItems = document.querySelectorAll(".menu-item");
-
-        function closeMenus() {
-            menuItems.forEach(function (item) {
-                item.classList.remove("open");
+            searchForm.addEventListener("submit", function (event) {
+                event.preventDefault();
+                searchProducts();
+                window.scrollTo(0, 0);
             });
-        }
 
-        menuItems.forEach(function (item) {
-            item.querySelector(".menu-link").addEventListener("click", function (event) {
-                if (window.matchMedia("(hover: none)").matches) {
-                    event.preventDefault();
-                    const isOpen = item.classList.contains("open");
+            searchInput.addEventListener("input", function () {
+                searchProducts();
+                window.scrollTo(0, 0);
+            });
+
+            const menuItems = document.querySelectorAll(".menu-item");
+
+            function closeMenus() {
+                menuItems.forEach(function (item) {
+                    item.classList.remove("open");
+                });
+            }
+
+            menuItems.forEach(function (item) {
+                item.querySelector(".menu-link").addEventListener("click", function (event) {
+                    if (window.matchMedia("(hover: none)").matches) {
+                        event.preventDefault();
+                        const isOpen = item.classList.contains("open");
+                        closeMenus();
+
+                        if (!isOpen) {
+                            item.classList.add("open");
+                        }
+                    }
+                });
+            });
+
+            document.querySelectorAll(".menu-draw a").forEach(function (link) {
+                link.addEventListener("click", function () {
+                    searchInput.value = "";
+                    searchProducts();
                     closeMenus();
+                });
+            });
 
-                    if (!isOpen) {
-                        item.classList.add("open");
+            document.addEventListener("click", function (event) {
+                if (!event.target.closest(".menu-item")) {
+                    closeMenus();
+                }
+            });
+
+            function setupSlider(slider, name, options, list) {
+                const photos = slider.querySelectorAll(".slides img");
+                const count = slider.querySelector(".slide-count");
+                let current = 0;
+                let startX = 0;
+
+                photos.forEach(function (photo, number) {
+                    if (photo.classList.contains("show")) {
+                        current = number;
+                    }
+                });
+
+                function markCurrent() {
+                    if (list) {
+                        for (const item of list.children) {
+                            item.classList.toggle("current", item.textContent === photos[current].alt);
+                        }
                     }
                 }
-            });
-        });
 
-        document.querySelectorAll(".menu-draw a").forEach(function (link) {
-            link.addEventListener("click", function () {
-                searchInput.value = "";
-                searchProducts();
-                closeMenus();
-            });
-        });
+                function goTo(number) {
+                    photos[current].classList.remove("show");
 
-        document.addEventListener("click", function (event) {
-            if (!event.target.closest(".menu-item")) {
-                closeMenus();
+                    if (options) {
+                        options.children[current].classList.remove("show");
+                    }
+
+                    current = (number + photos.length) % photos.length;
+                    photos[current].classList.add("show");
+
+                    if (options) {
+                        options.children[current].classList.add("show");
+                    }
+
+                    count.textContent = (current + 1) + " / " + photos.length;
+
+                    if (name) {
+                        name.textContent = photos[current].alt;
+                    }
+
+                    markCurrent();
+                }
+
+                if (list) {
+                    for (const item of list.children) {
+                        item.addEventListener("click", function () {
+                            goTo([...photos].findIndex(function (photo) {
+                                return photo.alt === item.textContent;
+                            }));
+                        });
+                    }
+
+                    markCurrent();
+                }
+
+                slider.querySelector(".prev").addEventListener("click", function () {
+                    goTo(current - 1);
+                });
+
+                slider.querySelector(".next").addEventListener("click", function () {
+                    goTo(current + 1);
+                });
+
+                slider.addEventListener("touchstart", function (event) {
+                    startX = event.touches[0].clientX;
+                }, { passive: true });
+
+                slider.addEventListener("touchend", function (event) {
+                    const move = event.changedTouches[0].clientX - startX;
+
+                    if (move > 40) {
+                        goTo(current - 1);
+                    } else if (move < -40) {
+                        goTo(current + 1);
+                    }
+                });
             }
-        });
 
-        const toTop = document.getElementById("to-top");
+            document.querySelectorAll(".slider").forEach(function (slider) {
+                const card = slider.closest(".product-card");
+                const options = card.querySelector(".options");
 
-        window.addEventListener("scroll", function () {
-            if (window.scrollY > 300) {
-                toTop.classList.remove("hidden");
-            } else {
-                toTop.classList.add("hidden");
+                setupSlider(slider, options ? null : card.querySelector(".slide-name"), options);
+            });
+
+            const viewer = document.getElementById("viewer");
+            const viewerPhoto = document.getElementById("viewer-photo");
+            const viewerModel = document.getElementById("viewer-model");
+            const viewerSpecs = document.getElementById("viewer-specs");
+
+            function getText(card, selector) {
+                const item = card.querySelector(selector);
+                return item ? item.textContent : "";
             }
-        });
-    </script>
+
+            function openViewer(card) {
+                const photo = card.querySelector(".slider, .product-img").cloneNode(true);
+                const model = card.querySelector(".slide-name");
+                const options = card.querySelector(".options");
+                const viewerOptions = document.getElementById("viewer-options");
+
+                viewerPhoto.replaceChildren(photo);
+                document.getElementById("viewer-category").textContent = getText(card, ".category");
+                document.getElementById("viewer-name").textContent = getText(card, ".product-name");
+                document.getElementById("viewer-price").textContent = getText(card, ".price");
+                document.getElementById("viewer-rating").replaceChildren(...card.querySelector(".rating").cloneNode(true).childNodes);
+                document.getElementById("viewer-button").replaceChildren(card.querySelector(".cart-btn").cloneNode(true));
+                viewerModel.textContent = getText(card, ".slide-name");
+
+                viewerSpecs.replaceChildren();
+                card.querySelectorAll(".specs li").forEach(function (item) {
+                    viewerSpecs.append(item.cloneNode(true));
+                });
+
+                viewerOptions.replaceChildren();
+                viewerSpecs.classList.toggle("models", model !== null && options === null);
+
+                if (options) {
+                    viewerOptions.append(options.cloneNode(true));
+                    viewerModel.textContent = "";
+                    document.getElementById("viewer-price").textContent = "";
+                    viewerSpecs.replaceChildren();
+                    setupSlider(photo, null, viewerOptions.firstElementChild);
+                } else if (photo.classList.contains("slider")) {
+                    setupSlider(photo, model ? viewerModel : null, null, model ? viewerSpecs : null);
+                }
+
+                viewer.showModal();
+                viewer.scrollTop = 0;
+
+                if (!history.state) {
+                    history.pushState("viewer", "");
+                }
+            }
+
+            cards.forEach(function (card) {
+                const name = card.querySelector(".product-name");
+                name.tabIndex = 0;
+                name.setAttribute("role", "button");
+
+                card.addEventListener("click", function (event) {
+                    if (!event.target.closest("button, a")) {
+                        openViewer(card);
+                    }
+                });
+
+                name.addEventListener("keydown", function (event) {
+                    if (event.key === "Enter") {
+                        openViewer(card);
+                    }
+                });
+            });
+
+            document.getElementById("viewer-close").addEventListener("click", function () {
+                viewer.close();
+            });
+
+            window.addEventListener("popstate", function () {
+                viewer.close();
+            });
+
+            const toTop = document.getElementById("to-top");
+
+            window.addEventListener("scroll", function () {
+                if (window.scrollY > 300) {
+                    toTop.classList.remove("hidden");
+                } else {
+                    toTop.classList.add("hidden");
+                }
+            });
+        </script>
 </body>
 
 </html>
